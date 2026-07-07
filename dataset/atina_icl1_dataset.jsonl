@@ -1,0 +1,1042 @@
+{"id": 1, "text": "Can I upgrade my plan later?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 2, "text": "I'm going to FCCPC with this complaint", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 3, "text": "Fix this for me", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 4, "text": "wetin happen to shipment NG5566?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 5, "text": "I would like to formally register my dissatisfaction", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 6, "text": "My app shows delivered but I never received anything", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 7, "text": "I'm just browsing", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 8, "text": "Please provide your complete refund terms", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 9, "text": "i don wait long enough, i need answer now", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 10, "text": "Something went wrong", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 11, "text": "Show me my last 5 transactions", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 12, "text": "Do you price match?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 13, "text": "My card was used without my permission", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 14, "text": "i need an update on my shipment asap", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 15, "text": "I want to stop it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 16, "text": "Check order TK-5512 for me", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 17, "text": "Connect me to a real person", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 18, "text": "Do you integrate with Google Workspace?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 19, "text": "delivery time?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 20, "text": "Do you offer dedicated support for enterprise?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 21, "text": "I need a recommendation for my use case", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 22, "text": "una go hear from me, dis na not acceptable", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 23, "text": "wetin be una loan interest rate?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 24, "text": "What is my current usage this month?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 25, "text": "Good afternoon, I'm back", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 26, "text": "Do you have a drop-off location near me?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 27, "text": "You seem smart", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 28, "text": "How many API calls have I used this month?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 29, "text": "Do you have a subscription plan for regular senders?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 30, "text": "Please connect me to your technical support team directly", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 31, "text": "What gaming accessories do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 32, "text": "This is cool", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 33, "text": "Please pass me to someone who can actually resolve this", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 34, "text": "Goodbye", "labels": ["GENERAL_CHAT"], "vertical": "logistics", "is_multilabel": false}
+{"id": 35, "text": "Hey there", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 36, "text": "e fail", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 37, "text": "Do you have a mutual fund product?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 38, "text": "What happens if I send to a wrong account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 39, "text": "Do you have express delivery packages?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 40, "text": "Can I export my data?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 41, "text": "Where can I find the changelog?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 42, "text": "I suspect fraud on my account", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 43, "text": "Confirm my transfer to Access Bank this morning", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 44, "text": "Is there a limit on API calls per month?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 45, "text": "You're amazing, thanks", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 46, "text": "Recommend the best savings plan and also show me my current balance", "labels": ["COMMERCE", "ACTION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 47, "text": "What is the cheapest plan with API access?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 48, "text": "What corporate shipping package do you have and track my last shipment?", "labels": ["COMMERCE", "ACTION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 49, "text": "E don do, thanks", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 50, "text": "Is there a card maintenance fee?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 51, "text": "That's it for today, bye!", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 52, "text": "Do you ship to Abuja?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 53, "text": "What file formats do you support?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 54, "text": "e possible to do installment payment?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 55, "text": "Compare your loan options", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 56, "text": "How do I track my delivery?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 57, "text": "What happens to my data if I cancel?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 58, "text": "which savings plan give highest interest?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 59, "text": "wetin be una refund policy and una still get that black bag?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 60, "text": "Do you have a plan for startups?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 61, "text": "Do you have this bag in black?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 62, "text": "How do I invite team members?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 63, "text": "Give me the escalation email of your team", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 64, "text": "Hello, what are your loan options, and also check what I currently owe?", "labels": ["GENERAL_CHAT", "COMMERCE", "ACTION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 65, "text": "Show me all transactions from this week", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 66, "text": "Do you wrap gifts?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 67, "text": "Is there a desktop app available?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 68, "text": "Check my balance, recommend a savings plan, and what's the minimum deposit?", "labels": ["ACTION", "COMMERCE", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 69, "text": "How far, what be your transfer limit?", "labels": ["GENERAL_CHAT", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 70, "text": "The amount was", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 71, "text": "abeg connect me to customer service rep", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 72, "text": "You're very helpful", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 73, "text": "Is there any pending transaction on my account?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 74, "text": "e don do, thanks my guy", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 75, "text": "I feel deceived by your company", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 76, "text": "I need to ship 50 packages monthly, do you have corporate pricing?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 77, "text": "Where can I find the documentation?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 78, "text": "Remove it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 79, "text": "My entire team cannot access the platform, this is urgent", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 80, "text": "Tell me about your delivery options and how much to ship 2kg to Abuja", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "logistics", "is_multilabel": true}
+{"id": 81, "text": "The cancellation, how does it work exactly?", "labels": ["CLARIFICATION", "KNOWLEDGE"], "vertical": "saas", "is_multilabel": true}
+{"id": 82, "text": "I want to cancel", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 83, "text": "Check that thing from before and tell me the status", "labels": ["CLARIFICATION", "ACTION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 84, "text": "Can I get a salary advance?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 85, "text": "I want to do the return thing, how does it work?", "labels": ["CLARIFICATION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 86, "text": "I need to know if my order has left the warehouse", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 87, "text": "Where is my order and what is your return policy if it arrives damaged?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 88, "text": "What's your claims process and how much to insure a 5kg package?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "logistics", "is_multilabel": true}
+{"id": 89, "text": "Is training available for new users?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 90, "text": "Heyy, how far?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 91, "text": "That account thing, what's the policy around it?", "labels": ["CLARIFICATION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 92, "text": "Has my order been shipped yet?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 93, "text": "Do you have a wishlist feature?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 94, "text": "What is the transfer limit per day?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 95, "text": "how many days i get to return item wey no work", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 96, "text": "I want to send money and also know my balance first", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 97, "text": "Can I pick up my order from a store?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 98, "text": "Omo, how far?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 99, "text": "I'm stuck", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 100, "text": "Do you ship to all 36 states?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 101, "text": "Check if my money transferred because nobody is helping me and I want a human", "labels": ["ACTION", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 102, "text": "Do you sell dollar bonds?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 103, "text": "Any deals on electronics today?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 104, "text": "Show me microwave ovens", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 105, "text": "What do I do if I forget my PIN?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 106, "text": "Could you please arrange a callback from a supervisor?", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 107, "text": "The order I mentioned", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 108, "text": "Cancel please", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 109, "text": "Can I get a custom contract?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 110, "text": "How do I reset my transaction PIN?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 111, "text": "My account was hacked", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 112, "text": "Do you have a fixed deposit product?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 113, "text": "I want to surprise my girlfriend, budget 20000", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 114, "text": "how long international shipping take?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 115, "text": "Tell me the price and also if it comes in red", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 116, "text": "I want to change it", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 117, "text": "Show me solar panels", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 118, "text": "Please reverse this", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 119, "text": "How do I close my account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 120, "text": "What is the refund process? Because I've been trying to get mine for 6 weeks", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 121, "text": "What is your SLA for enterprise customers?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 122, "text": "I need real-time location of my delivery", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 123, "text": "thanks joor", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 124, "text": "Show me earbuds under 10000 naira", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 125, "text": "This has affected my business, I need compensation", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 126, "text": "Can I get a statement for tax purposes?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 127, "text": "very helpful, Allah ya sa albarka", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 128, "text": "Show me women's shoes size 40", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 129, "text": "I've tried everything, nothing is working", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 130, "text": "Noted, thank you", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 131, "text": "Did my card get charged this month?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 132, "text": "Your agent was rude and unprofessional", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 133, "text": "Show me dumbbells", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 134, "text": "Transfer it", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 135, "text": "What programming languages does your SDK support?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 136, "text": "The last subscription situation", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 137, "text": "How does your auto-save feature work?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 138, "text": "The product situation", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 139, "text": "Is there a size limit for packages?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 140, "text": "A package worth 500,000 naira is missing", "labels": ["ESCALATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 141, "text": "Hello, anyone available?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 142, "text": "Do you track deliveries in real time?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 143, "text": "I need a printer for an office", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 144, "text": "wetin I go do if my package no deliver?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 145, "text": "Track two shipments: NG1122 and NG3344", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 146, "text": "okay na, e don do", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 147, "text": "Where is my order?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 148, "text": "My tracking number is LG-4490, where is it?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 149, "text": "Great, I'll try that", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 150, "text": "No one has gotten back to me after 5 emails", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 151, "text": "How do I get a waybill?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 152, "text": "Is my shipment out for delivery today?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 153, "text": "How long do you keep backups?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 154, "text": "I have a legal matter that requires your compliance team", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 155, "text": "How long does delivery take?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 156, "text": "Can I pause my subscription?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 157, "text": "Is there a plan with unlimited storage?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 158, "text": "this your service na rubbish, i want manager", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 159, "text": "abeg this is urgent, my account don hack", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 160, "text": "Did the rider attempt delivery today?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 161, "text": "How do I get a proof of delivery?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 162, "text": "Sort this out please", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 163, "text": "Check my account balance and how long does a transfer take?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 164, "text": "Do you have an offline mode?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 165, "text": "Please help ASAP", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 166, "text": "Do you have a physical card?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 167, "text": "transfer limit?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 168, "text": "Hello! I need some help", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 169, "text": "How many points do I earn per purchase?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 170, "text": "Do you require a signature on delivery?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 171, "text": "Any inverter battery below 80000 naira?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 172, "text": "How do I get the stuff?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 173, "text": "you dey available for night?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 174, "text": "Sup", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 175, "text": "Interesting chat", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 176, "text": "How do I apply a discount code?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 177, "text": "Do you like your job?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 178, "text": "How do I set up webhooks?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 179, "text": "What happens when my trial ends?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 180, "text": "How do I enable dark mode?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 181, "text": "Compare your delivery options for me", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 182, "text": "Do I need to package the item myself?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 183, "text": "What is your cutoff time for same-day pickup?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 184, "text": "Do you have a dollar savings account?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 185, "text": "Do you deliver on public holidays?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 186, "text": "I accidentally sent a large sum to the wrong person", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 187, "text": "Please clarify your late delivery compensation policy", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 188, "text": "How many API calls left this month and what's the overage charge?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "saas", "is_multilabel": true}
+{"id": 189, "text": "What's the cheapest option to ship 5kg?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 190, "text": "What is your refund policy because I want to make a formal complaint about my order", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 191, "text": "How do I know if a seller is verified?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 192, "text": "Same issue as before", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 193, "text": "Hey, what is my subscription renewal date?", "labels": ["GENERAL_CHAT", "ACTION"], "vertical": "saas", "is_multilabel": true}
+{"id": 194, "text": "What is my available credit limit?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 195, "text": "Good morning, show me your best deals today", "labels": ["GENERAL_CHAT", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 196, "text": "Show me mechanical keyboards", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 197, "text": "What exactly are you able to help with?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 198, "text": "Do you provide audit logs?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 199, "text": "Is there a limit on how many projects I can create?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 200, "text": "Emergency: wrong account credited with my company's payroll", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 201, "text": "Do you offer same-day delivery?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 202, "text": "I want to buy school supplies for my kids", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 203, "text": "na AI be this?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 204, "text": "I need to speak to a manager", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 205, "text": "Do you have feelings?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 206, "text": "How do I get my account statement?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 207, "text": "I am not happy with this at all", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 208, "text": "Check how much storage I have used", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 209, "text": "nothing dey show", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 210, "text": "How do I dispute a transaction?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 211, "text": "make it work na", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 212, "text": "There's a problem", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 213, "text": "Show me my last transaction and explain the transfer charge", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 214, "text": "Can you speak Yoruba?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 215, "text": "I need a good modem for my small office", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 216, "text": "Was the payment to Zenith Bank successful?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 217, "text": "This doesn't work", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 218, "text": "I want the best phone camera below 150k", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 219, "text": "How do I contact support?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 220, "text": "Alright, I'm good now", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 221, "text": "I want to buy baby formula", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 222, "text": "make I know if item authentic before I buy", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 223, "text": "Show me party supplies", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 224, "text": "You've been very patient, thanks", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 225, "text": "How do I send a package from Lagos to London?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 226, "text": "How much is it and which should I pick?", "labels": ["CLARIFICATION", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 227, "text": "Check my account balance please", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 228, "text": "Show me washing machines", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 229, "text": "Do you offer bulk shipping discounts?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 230, "text": "OK I'm done for now", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 231, "text": "What is the status of my delivery?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 232, "text": "Do you have weekend pickup?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 233, "text": "Can I use the API without a paid plan?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 234, "text": "What's your cheapest plan?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 235, "text": "I wan buy and return at the same time", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 236, "text": "What is the charge for USSD transactions?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 237, "text": "How do I send a fragile item safely?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 238, "text": "Confirm if order 7841 has been dispatched", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 239, "text": "Reset it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 240, "text": "Do you have flash sales?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 241, "text": "Good evening", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 242, "text": "I can't do it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 243, "text": "Confirm this", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 244, "text": "this na pure nonsense, manager come out", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 245, "text": "wetin you fit help me do?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 246, "text": "Perfect, thanks", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 247, "text": "How long does a reversal take?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 248, "text": "Ẹ káàárọ̀", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 249, "text": "What is the charge for international transfers?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 250, "text": "How do I change my billing email?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 251, "text": "What happens to my money if I close my account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 252, "text": "What is my current balance?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 253, "text": "You understand me better than the last chatbot I used", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 254, "text": "What are you able to do exactly?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 255, "text": "The issue I reported", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 256, "text": "What investment options do you offer?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 257, "text": "I need urgent help, this is an emergency", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 258, "text": "I want to buy something but don't know what to pick", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 259, "text": "you be robot or human?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 260, "text": "Compare your savings plans", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 261, "text": "Check the status of my downgrade request", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 262, "text": "Something is wrong and I need to speak to someone now", "labels": ["CLARIFICATION", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 263, "text": "una take my money do nothing, this na scam", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 264, "text": "Can I request a specific delivery time?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 265, "text": "Tell me something interesting", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 266, "text": "How do I enable SSO?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 267, "text": "Your system debited me without delivering anything", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 268, "text": "Sannu", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 269, "text": "wetin be the most popular plan wey people dey buy?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 270, "text": "It's been 3 months and my refund hasn't come", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 271, "text": "show me ankara fabric wey go match navy blue", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 272, "text": "How much did I spend last month?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 273, "text": "Do you accept frozen or perishable items?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 274, "text": "I want to buy a projector", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 275, "text": "What happened to it?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 276, "text": "Can I receive money from abroad?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 277, "text": "I want to ship 10 boxes regularly, any discount?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 278, "text": "What's the status?", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 279, "text": "Do you accept USSD payment?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 280, "text": "How do I use a voucher code?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 281, "text": "i need something wey i fit use for cooking, budget 30k", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 282, "text": "check my order and connect me to agent because this is urgent", "labels": ["ACTION", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 283, "text": "What happens if my item arrives damaged?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 284, "text": "Howdy", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 285, "text": "I want to do the thing", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 286, "text": "I have 2 million naira to invest, what do you suggest?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 287, "text": "api limit?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 288, "text": "How do I transfer account ownership?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 289, "text": "I want to compare your shipping tiers", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 290, "text": "Do you offer white-labeling?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 291, "text": "What is your data retention policy?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 292, "text": "abeg wetin be my balance for savings wallet?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 293, "text": "Do you sell treasury bills?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 294, "text": "Do you accept Paystack or Flutterwave?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 295, "text": "How fast can you respond?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 296, "text": "I'm just waiting for my delivery so I'm chatting", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 297, "text": "Good morning, how are you today?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 298, "text": "Has it been approved?", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 299, "text": "how to get invoice for my subscription", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 300, "text": "I want to buy a phone and also track my last order", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 301, "text": "The thing that failed", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 302, "text": "What standing desks do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 303, "text": "Great UI by the way", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 304, "text": "Do you offer third-party logistics services?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 305, "text": "Give me an update on shipment AB1234", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 306, "text": "It failed", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 307, "text": "How do I generate an API key?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 308, "text": "Kindly furnish me with details on your enterprise pricing", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 309, "text": "recommend furniture for a small living room", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 310, "text": "My account shows zero balance but I had funds", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 311, "text": "Like I said", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 312, "text": "abeg track this number for me: LG9922", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 313, "text": "I need exercise equipment for home", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 314, "text": "Shipment LGS-0041 status please", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 315, "text": "I need to speak with your data protection officer", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 316, "text": "I need this resolved today or I'm leaving your platform", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 317, "text": "I appreciate the help but I really need to speak to a person", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 318, "text": "Do you have a trial for the enterprise plan?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 319, "text": "I have been a loyal customer and this is how you treat me", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 320, "text": "Is my data secure?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 321, "text": "Can I set a savings goal?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 322, "text": "I need information", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 323, "text": "I want a plan that includes onboarding help", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 324, "text": "When does my subscription expire?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 325, "text": "What is the charge for sending money?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 326, "text": "Can I share reports with people outside my team?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 327, "text": "What savings plan gives the best returns?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 328, "text": "Track my shipment and what happens if it gets lost?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "logistics", "is_multilabel": true}
+{"id": 329, "text": "Where are your servers located?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 330, "text": "Can you understand pidgin?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 331, "text": "i send money, e don reach the person?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 332, "text": "Tell me your prices and also check if my last payment worked", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 333, "text": "I want to return it", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 334, "text": "Check if my team member has accepted the invite", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 335, "text": "What kind of questions can you answer?", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 336, "text": "I'd prefer to speak with a person about this", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 337, "text": "Get me a human agent now", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 338, "text": "I will post this on Twitter if nobody helps me", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 339, "text": "Do you remember our past conversations?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 340, "text": "e no dey show anything", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 341, "text": "how I go block my card if I lose am?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 342, "text": "What card gives the most cashback?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 343, "text": "How do I file a claim for a delayed shipment?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 344, "text": "Show me natural hair products", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 345, "text": "Can I restore deleted data?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 346, "text": "I'll come back later", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 347, "text": "How many users can I add to my account?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 348, "text": "I want to report a scam", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 349, "text": "My order number is 45672, please check it", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 350, "text": "Is there role-based access control?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 351, "text": "How do I block my card?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 352, "text": "Do you offer nonprofit pricing?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 353, "text": "Can you handle complaints?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 354, "text": "What savings plan is best, what's my current balance, and how do I transfer between plans", "labels": ["COMMERCE", "ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 355, "text": "Let me talk to the owner of this company", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 356, "text": "i go report this matter for social media", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 357, "text": "I want to return the recent one", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 358, "text": "Hi, can you check my balance?", "labels": ["GENERAL_CHAT", "ACTION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 359, "text": "Is my parcel in Lagos or Abuja yet?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 360, "text": "I need a good office chair", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 361, "text": "e possible to collect order for your office?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 362, "text": "I sent a message about", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 363, "text": "What's the weather like?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 364, "text": "Are all your electronics brand new?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 365, "text": "wetin be the forex rate today?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 366, "text": "Maybe later", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 367, "text": "wetin be the difference between free and paid plan", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 368, "text": "All good now, thank you", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 369, "text": "How do I schedule a recurring transfer?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 370, "text": "Do you ever get tired?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 371, "text": "Recommend a good blender for home use", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 372, "text": "wetin be your delivery charge and e get any phone wey cost less than 50k?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 373, "text": "Good morning, I need help with my subscription", "labels": ["GENERAL_CHAT", "KNOWLEDGE"], "vertical": "saas", "is_multilabel": true}
+{"id": 374, "text": "wetin be the plan thing again?", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 375, "text": "Do you have a referral program?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 376, "text": "What is your compensation policy for late delivery? Because mine is very late and I'm upset", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 377, "text": "What's your cheapest generator?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 378, "text": "show me all the credit alert this month", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 379, "text": "e no dey work", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 380, "text": "Show me my savings balance separately", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 381, "text": "You people don't know what you're doing", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 382, "text": "Track my package and also give me the return form", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 383, "text": "I need to cancel it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 384, "text": "is there any hidden charges?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 385, "text": "Show me laptops under 200000 naira", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 386, "text": "when my subscription go expire?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 387, "text": "How does the returns work and do you have this jacket in blue?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 388, "text": "Hi, is anyone there?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 389, "text": "This is a good experience so far", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 390, "text": "What is the minimum order amount?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 391, "text": "When is my loan due?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 392, "text": "warranty?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 393, "text": "This is unacceptable", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 394, "text": "How do I migrate data from another platform?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 395, "text": "I need assistance", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 396, "text": "What's your forex rate and do you have a dollar savings product?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 397, "text": "Na wa o, good afternoon", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 398, "text": "Is there a plan without the storage limit?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 399, "text": "I would appreciate speaking with a customer service agent please", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 400, "text": "nobody dey pick my call, this na bad service", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 401, "text": "How do I refer a friend?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 402, "text": "I want to buy and also return something", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 403, "text": "Can I set a price alert?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 404, "text": "How do I get a refund?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 405, "text": "I'm exploring the site", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 406, "text": "This is the worst customer service I have ever experienced", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 407, "text": "Bonjour", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 408, "text": "e possible make third party collect package for me?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 409, "text": "the transfer i do this morning don enter?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 410, "text": "where my parcel dey?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 411, "text": "Can I talk to your supervisor?", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 412, "text": "I'm bored", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 413, "text": "Are you human?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 414, "text": "How do I link my bank account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 415, "text": "You're pretty smart for a bot", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 416, "text": "Hey, good evening", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 417, "text": "That's all I needed, cheers", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 418, "text": "Hello, what laptops do you have?", "labels": ["GENERAL_CHAT", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 419, "text": "Do you accept installment payments?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 420, "text": "I want to buy a new plan and also check my current subscription", "labels": ["COMMERCE", "ACTION"], "vertical": "saas", "is_multilabel": true}
+{"id": 421, "text": "What is the interest rate on your loans?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 422, "text": "What is my balance and how do I transfer between accounts?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 423, "text": "The one I ordered last week, where is it?", "labels": ["CLARIFICATION", "ACTION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 424, "text": "Do you accept Paystack and which plan supports team collaboration?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 425, "text": "i would like to understand the cancellation policy in detail", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 426, "text": "What is your cheapest plan for weekly shipments?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 427, "text": "Very helpful, thank you", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 428, "text": "I want the current status of all my active orders", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 429, "text": "I'm unhappy, tell me your complaints process, and I want a human too", "labels": ["ESCALATION", "KNOWLEDGE", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 430, "text": "Check my subscription status and what happens when it expires?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "saas", "is_multilabel": true}
+{"id": 431, "text": "My card was cloned and used for fraudulent transactions", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 432, "text": "I need a senior staff to handle this", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 433, "text": "Yo!", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 434, "text": "How much is in my wallet?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 435, "text": "I will dispute this charge with my bank", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 436, "text": "Do you support two-factor authentication?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 437, "text": "Thanks, I got what I needed", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 438, "text": "Just checking if this works", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 439, "text": "cancel policy?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 440, "text": "Confirm delivery of waybill WB-9920", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 441, "text": "wen will my refund come", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 442, "text": "Do you have a community forum?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 443, "text": "What integrations do you support?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 444, "text": "I need this fixed", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 445, "text": "my account dey restricted, wetin i go do?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 446, "text": "e no gree work", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 447, "text": "Do you ship hazardous materials?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 448, "text": "Do you have a status page?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 449, "text": "Confirm my payment and how long does it take to reflect?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 450, "text": "How do I create a shipment online?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 451, "text": "Yo, anyone online?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 452, "text": "wetin you fit do for me?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 453, "text": "Can I return a sale item?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 454, "text": "Can I get a demo before buying?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 455, "text": "Can you help?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 456, "text": "e no enter", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 457, "text": "How do I save items for later?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 458, "text": "I want to make a formal complaint", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 459, "text": "Do you sell second-hand laptops?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 460, "text": "how long before my account expire after trial", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 461, "text": "The one I sent earlier", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 462, "text": "How do I upgrade my account tier?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 463, "text": "What's up?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 464, "text": "Hi, I want to see your available savings plans", "labels": ["GENERAL_CHAT", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 465, "text": "my balance and how una dey calculate interest?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 466, "text": "Ehen, na so. Thanks", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 467, "text": "wetin be the plan wey go give me custom domain?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 468, "text": "I have been waiting for 2 weeks, this is ridiculous", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 469, "text": "Do you have a returns logistics service?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 470, "text": "How much does it cost and do you deliver to Enugu?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 471, "text": "i no see the alert, check if payment enter", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 472, "text": "Track shipment NG8821", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 473, "text": "I like how quickly you respond", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 474, "text": "I run a small business, what do you recommend?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 475, "text": "What about the other one?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 476, "text": "I have a problem", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 477, "text": "Nice, very smooth", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 478, "text": "I appreciate it", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 479, "text": "Check my shipment ABJ-4411, it's been 3 weeks, connect me to manager", "labels": ["ACTION", "ESCALATION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 480, "text": "How do I calculate shipping cost?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 481, "text": "The plan wahala", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 482, "text": "I dey find affordable fridge, wetin una get?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 483, "text": "I would prefer to continue this conversation with a live agent", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 484, "text": "Can you tell me a joke?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 485, "text": "oga i no wan talk to robot, give me human being", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 486, "text": "my package never reach me, help me check am", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 487, "text": "abeg show me something wey i fit buy for 5k", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 488, "text": "I require information on your AML/KYC policy", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 489, "text": "What is the BVN verification process?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 490, "text": "How do I get a virtual card?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 491, "text": "I've sent 10 emails and no one has responded", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 492, "text": "Hey, quick question", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 493, "text": "What is the status of my support ticket #9812?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 494, "text": "na how many admin I fit add for one account?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 495, "text": "I need a plan that supports 50 users", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 496, "text": "Compare your standard and express pricing", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 497, "text": "Can I use my card abroad?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 498, "text": "What is your NIN verification process?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 499, "text": "Our payment system is down, we need help immediately", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 500, "text": "Someone changed my account email without my consent", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 501, "text": "I want a sport bag", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 502, "text": "The product I bought was", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 503, "text": "abeg check my order, number is 9012", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 504, "text": "See you later", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 505, "text": "Fantastic help, cheers", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 506, "text": "What is covered under shipment insurance?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 507, "text": "Got it, thanks!", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 508, "text": "Your service is terrible", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 509, "text": "na which phone e get best camera for your shop?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 510, "text": "Check my order and what is the warranty on this product?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 511, "text": "just handle am for me", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 512, "text": "What are your payment options and do you have any current deals?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 513, "text": "What payment options are available?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 514, "text": "I need a change", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 515, "text": "Do you have a buyer protection policy?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 516, "text": "You caused me to lose money because of your system failure", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 517, "text": "Good morning", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 518, "text": "When will my order arrive?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 519, "text": "How do I cancel my subscription?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 520, "text": "I need proof that my package was delivered", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 521, "text": "What is your policy on undeliverable packages?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 522, "text": "I am very disappointed", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 523, "text": "Can I buy extra seats without upgrading my plan?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 524, "text": "Where is it?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 525, "text": "Hi there!", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 526, "text": "Do you sell authentic designer products?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 527, "text": "What's your warranty policy and do you sell refurbished laptops?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 528, "text": "Error", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 529, "text": "My tracking is", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 530, "text": "what be una return policy and una still get that blue shoe for size 40", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 531, "text": "Is order 0034 still pending?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 532, "text": "una dey do pickup on Saturday?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 533, "text": "I'll check back tomorrow", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 534, "text": "Ok I need to think about it", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 535, "text": "I want to stop everything", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 536, "text": "Do you have a money-back guarantee and what's your premium plan price?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 537, "text": "Is there a setup fee?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 538, "text": "The package from last week", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 539, "text": "How can you help me?", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 540, "text": "Check my account and also tell me how to upgrade", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 541, "text": "Send me the details of", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 542, "text": "which laptop better for graphics design work?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 543, "text": "Are you conscious?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 544, "text": "I need a delivery update for my purchase from Monday", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 545, "text": "And the second option?", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 546, "text": "Thanks so much!", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 547, "text": "Track my order ORD-8821", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 548, "text": "What payment methods do you accept?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 549, "text": "Good morning, show me phones under 150k, check my order status, and your return window", "labels": ["GENERAL_CHAT", "COMMERCE", "ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 550, "text": "I was skeptical but this is actually useful", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 551, "text": "It's not working", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 552, "text": "Can you find my", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 553, "text": "Show me phones under 100k, check my order status for the one I already bought, and what is your return policy", "labels": ["COMMERCE", "ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 554, "text": "Is my package on the way?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 555, "text": "Where is my package right now?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 556, "text": "hey, what plans do you offer?", "labels": ["GENERAL_CHAT", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 557, "text": "Can I use my own domain?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 558, "text": "That was helpful, thank you", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 559, "text": "How do I file a claim for a damaged package?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 560, "text": "When will it be done?", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 561, "text": "It's not working and I'm very angry, connect me to agent", "labels": ["CLARIFICATION", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 562, "text": "I need to know if my replacement order has been processed", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 563, "text": "Are you doing well?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 564, "text": "Same as last time", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 565, "text": "Do you have a bulk shipping plan?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 566, "text": "Can I pay with a Nigerian debit card?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 567, "text": "What do you think about Nigeria?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 568, "text": "Do you have a business account?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 569, "text": "Do you work 24/7?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 570, "text": "What is your rate for 1kg from Ibadan to Abuja?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 571, "text": "What plan is best for a growing startup?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 572, "text": "una get salary advance product?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 573, "text": "I'll reach out again", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 574, "text": "How do I package my item for shipping?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 575, "text": "What is the status of order number EC-22910?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 576, "text": "What areas do you not cover?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 577, "text": "i wan do am", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 578, "text": "What ceiling fans do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 579, "text": "Are you available on weekends?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 580, "text": "There's an issue", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 581, "text": "i wan know if una accept bank transfer", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 582, "text": "are there extra charges for international transfers", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 583, "text": "What's your shipping policy and do you deliver to Port Harcourt?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 584, "text": "Do you sell children's toys?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 585, "text": "Do you accept USSD and which plan allows team collaboration?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 586, "text": "What are your service level agreements?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 587, "text": "Are you GDPR compliant?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 588, "text": "How do I add a beneficiary?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 589, "text": "I want something nice for a 5 year old", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 590, "text": "I wan do regular shipment, e get any discount?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 591, "text": "What's your data breach policy? I think my account was compromised and I need someone senior", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 592, "text": "What smartwatches do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 593, "text": "The delivery matter", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 594, "text": "I like this chat feature", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 595, "text": "What is the minimum deposit?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 596, "text": "I want to see your phones and also track my last order", "labels": ["COMMERCE", "ACTION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 597, "text": "I need help please", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 598, "text": "This chatbot is useless, give me a human", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 599, "text": "I need a good budget smartphone", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 600, "text": "What happened with that?", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 601, "text": "e don do me", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 602, "text": "What is your return policy?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 603, "text": "una go hear from my lawyer", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 604, "text": "Where is my parcel and what do I do if it's delayed?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "logistics", "is_multilabel": true}
+{"id": 605, "text": "Is my account verified and what docs do I need to upgrade tier?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 606, "text": "What courier do you use?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 607, "text": "Cancel the one from yesterday", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 608, "text": "I need a human to handle this, no disrespect to the AI", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 609, "text": "Is there a sandbox environment for testing?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 610, "text": "What is your earliest pickup time?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 611, "text": "wetin be the update on my delivery?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 612, "text": "What plan do I need and also check if my payment went through?", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 613, "text": "I sent money 30 minutes ago, has it been received?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 614, "text": "Your response time is very poor", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 615, "text": "Transfer this chat to a live agent", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 616, "text": "What's my account balance? Because I think I was double charged and I need help", "labels": ["ACTION", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 617, "text": "Block it", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 618, "text": "What happens if my package is lost?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 619, "text": "Can I redirect a package to another address?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 620, "text": "What is your API limit and which plan gives the highest?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 621, "text": "I want a dress for a wedding, budget 15000 naira", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 622, "text": "Do you offer insurance on shipments?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 623, "text": "Is there a way to reach your support team directly?", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 624, "text": "Something happened to my account", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 625, "text": "Is there a yearly billing option?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 626, "text": "Reverse the last thing", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 627, "text": "Help me", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 628, "text": "how long warranty e last for electronics?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 629, "text": "I was given wrong information by your agent", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 630, "text": "show me all the generators wey dey available", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 631, "text": "Please escalate this to your technical team immediately", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 632, "text": "Greetings", "labels": ["GENERAL_CHAT"], "vertical": "fintech", "is_multilabel": false}
+{"id": 633, "text": "Do you ship to Kano and what's the cost for 3kg?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "logistics", "is_multilabel": true}
+{"id": 634, "text": "Show me the breakdown of today's transactions", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 635, "text": "I want to check my", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 636, "text": "my loan balance, wetin remain?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 637, "text": "What skincare products do you carry?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 638, "text": "how I go know when my plan don expire?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 639, "text": "What is your best product for long-term savings?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 640, "text": "How do I become a vendor on your platform?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 641, "text": "Do you sell UK used items?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 642, "text": "What items can you ship?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 643, "text": "What is the card delivery time?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 644, "text": "trial period?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 645, "text": "My shipment wahala", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 646, "text": "How do I reset my password?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 647, "text": "Are your products original?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 648, "text": "I want a good webcam for remote work", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 649, "text": "Explain your fraud policy because I think someone hacked my account and I need help now", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 650, "text": "Kindly transfer me to a live agent", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 651, "text": "What phones do you have in stock?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 652, "text": "Heyyy", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 653, "text": "Cool, speak later", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 654, "text": "Check if my payment was successful", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 655, "text": "Are you ChatGPT?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 656, "text": "Good morning, track order 8812, also what's your exchange policy?", "labels": ["GENERAL_CHAT", "ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 657, "text": "I am escalating this issue", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 658, "text": "Hi! Let me ask something", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 659, "text": "Can I include a gift message?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 660, "text": "How do I increase my transfer limit?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 661, "text": "Subscribe me and also cancel my current plan", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 662, "text": "Just testing this out", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 663, "text": "How long does a bank transfer take?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 664, "text": "shipping cost?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 665, "text": "Abeg how I go reset my password?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 666, "text": "Do you handle customs clearance?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 667, "text": "e get limit for how much I fit save?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 668, "text": "No worries, I'll figure it out", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 669, "text": "Are you licensed by the CBN?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 670, "text": "pls what are ur working hours", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 671, "text": "What is your name?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 672, "text": "Check my current plan", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 673, "text": "When will delivery attempt happen again?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 674, "text": "How long does international shipping take?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 675, "text": "I received a phishing message claiming to be from you", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 676, "text": "help me choose between plan A and B", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 677, "text": "Is there a monthly maintenance fee?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 678, "text": "i wan transfer my account to another person, how?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 679, "text": "Where exactly is my parcel right now?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 680, "text": "am no enter", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 681, "text": "Is there a way to get a callback?", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 682, "text": "Is there a Notion or Confluence integration?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 683, "text": "What browsers do you support?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 684, "text": "check my balance and also how I go save more", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 685, "text": "Are you powered by AI?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 686, "text": "Can I exchange a product instead of returning?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 687, "text": "abeg help me", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 688, "text": "wetin be the status of my last order?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 689, "text": "una get flash sale? when?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 690, "text": "What is the difference between standard and express delivery?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 691, "text": "My shipment has been at your facility for 3 weeks with no movement", "labels": ["ESCALATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 692, "text": "wetin be my balance?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 693, "text": "somebody use my card without my permission", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 694, "text": "Did my order leave the warehouse yet?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 695, "text": "What plan is best for a 10-person team?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 696, "text": "Do you offer onboarding assistance?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 697, "text": "Tell me about yourself", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 698, "text": "Can I open a joint account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 699, "text": "When did my last salary credit come in?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 700, "text": "My issue has been unresolved for a month", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 701, "text": "Is my subscription active because I was charged and it's still not working, get me a manager", "labels": ["ACTION", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 702, "text": "this don pass joke, i need real human now", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 703, "text": "Thanks for your help!", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 704, "text": "Do you offer a free trial?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 705, "text": "Have a great day!", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 706, "text": "What's the cheapest option for a solo developer?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 707, "text": "abeg track ABJ-7712 for me", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 708, "text": "Hey, quick one", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 709, "text": "Show me transactions from yesterday", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 710, "text": "What is the maximum file upload size?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 711, "text": "Hello, good day", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 712, "text": "How much is my next loan repayment?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 713, "text": "Recommend a plan for an NGO", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 714, "text": "Is my account in good standing?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 715, "text": "How do I enable transaction notifications?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 716, "text": "Do you have a mobile app?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 717, "text": "how una referral program dey work?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 718, "text": "What running shoes do you have for men?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 719, "text": "What plan includes API? Check my current quota. I want to upgrade now.", "labels": ["KNOWLEDGE", "ACTION", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 720, "text": "Move it", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 721, "text": "Track shipment NG1234, what's your claims policy, and I need to escalate this", "labels": ["ACTION", "KNOWLEDGE", "ESCALATION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 722, "text": "What plans do you have and when does my current one expire?", "labels": ["COMMERCE", "ACTION"], "vertical": "saas", "is_multilabel": true}
+{"id": 723, "text": "una do deliver on sunday?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 724, "text": "I want to speak to a human", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 725, "text": "Bye for now", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 726, "text": "The money one", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 727, "text": "What's your price for next-day delivery?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 728, "text": "I'm referring to what I sent earlier", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 729, "text": "What are your best selling products?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 730, "text": "Where is my package and how do I return it if it's wrong?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 731, "text": "Switch it", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 732, "text": "What is my loan balance?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 733, "text": "What time is it where you are?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 734, "text": "check my account", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 735, "text": "Do you offer overnight delivery?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 736, "text": "Where's my order and also I want to return another one", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 737, "text": "Who are you?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 738, "text": "Is cash on delivery available?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 739, "text": "how long e go take to reverse wrong transfer?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 740, "text": "What routers do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 741, "text": "Show me formal shoes size 43", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 742, "text": "Which tier gives access to priority support?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 743, "text": "What is the shipping cost to Lagos?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 744, "text": "Hi, what is your return policy?", "labels": ["GENERAL_CHAT", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 745, "text": "How are you?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 746, "text": "I want a written apology and a resolution", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 747, "text": "The money issue", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 748, "text": "What's the interest rate on savings and do you have a dollar account?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 749, "text": "What yoga mats do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 750, "text": "Show my last 5 transactions and what are the transfer charges?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 751, "text": "Can I set a spending limit on my card?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 752, "text": "What do most small businesses go for?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 753, "text": "Can you help with everything?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 754, "text": "How much have I saved this month?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 755, "text": "When does my free trial end?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 756, "text": "What happens to my projects if I downgrade my plan?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 757, "text": "how long card delivery go take?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 758, "text": "Is my deposit NDIC insured?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 759, "text": "check if order 3344 don ship", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 760, "text": "Do you have Samsung Galaxy A54?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 761, "text": "I demand to be contacted by your CEO's office", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 762, "text": "I made a payment this morning, confirm it please", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 763, "text": "I was scammed by someone claiming to work for your company", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 764, "text": "wetin you fit recommend for a 2 year old child?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 765, "text": "Hi, show me solar inverters, check my last order, and tell me your return policy", "labels": ["GENERAL_CHAT", "COMMERCE", "ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 766, "text": "When was my last payment?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 767, "text": "Can I pay on delivery?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 768, "text": "How many active users are on my account?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 769, "text": "That thing I asked before", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 770, "text": "Ndewo", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 771, "text": "When will my refund hit my account?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 772, "text": "Oga good morning", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 773, "text": "How do I know if an item is in stock?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 774, "text": "I want to buy a refrigerator, what are the options?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 775, "text": "My order shows processing but it has been 5 days", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 776, "text": "Do you have a loyalty program?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 777, "text": "Do you have a student discount?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 778, "text": "show me wetin i spend today", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 779, "text": "My transfer failed and I want to speak to someone immediately", "labels": ["ACTION", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 780, "text": "My shipment was supposed to arrive today", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 781, "text": "Is there a withdrawal fee?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 782, "text": "How long before an uncollected package is returned?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 783, "text": "Is there a limit on storage?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 784, "text": "What are your plans and can you check my account?", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 785, "text": "Any update?", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 786, "text": "Has my parcel been picked up?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 787, "text": "just check my balance quickly", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 788, "text": "kindly let me know your refund timeline", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 789, "text": "Track my order number 8812 because it's been 2 weeks and I'm very angry", "labels": ["ACTION", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 790, "text": "Can I pay with transfer?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 791, "text": "Do you have a student plan and what does it include?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 792, "text": "I'm having trouble", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 793, "text": "I need a gas cooker", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 794, "text": "What plan includes custom branding?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 795, "text": "Hello, track shipment NG-7712 for me please", "labels": ["GENERAL_CHAT", "ACTION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 796, "text": "Please help me with this", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 797, "text": "What time will my order arrive today?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 798, "text": "I ordered on Monday, still no update", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 799, "text": "Which account type earns the most interest?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 800, "text": "How do I return an item and can I also find the same item in another color?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 801, "text": "Can you explain your fraud protection policy? I think I've been defrauded through your platform", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 802, "text": "I need email contact for your complaints department", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 803, "text": "Hi again", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 804, "text": "Not sure what I want yet", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 805, "text": "How do I become a logistics partner?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 806, "text": "What is your policy on counterfeit items?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 807, "text": "What I asked about yesterday", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 808, "text": "I need a plan for 3 users", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 809, "text": "What is your foreign exchange rate?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 810, "text": "Do you support OAuth login?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 811, "text": "I want to get a birthday cake, do you have bakeries?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 812, "text": "what currencies do you support", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 813, "text": "do you guys have a money back guarantee", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 814, "text": "Has my invoice been generated for this month?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 815, "text": "When is your next sale?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 816, "text": "What is the renewal date for my subscription?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 817, "text": "Can I cancel an order after placing it?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 818, "text": "What is your response time for support tickets?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 819, "text": "Has the reversal been processed?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 820, "text": "What is the maximum wallet balance?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 821, "text": "How does your auto-save work and what product gives the best return?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 822, "text": "Hello! Hope you're well", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 823, "text": "Is my trial still active?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 824, "text": "What items are not returnable?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 825, "text": "How many seats do I have left?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 826, "text": "I don't understand", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 827, "text": "I need to know the transfer fee and also your dollar account interest rate", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 828, "text": "Hi", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 829, "text": "abeg sort am out", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 830, "text": "What is your uptime guarantee?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 831, "text": "Do you have video tutorials?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 832, "text": "Undo what happened", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 833, "text": "How do I calculate dimensional weight?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 834, "text": "What is your refund policy?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 835, "text": "How does the auction feature work?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 836, "text": "I'm done with this company", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 837, "text": "una accept bank transfer for payment?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 838, "text": "Do you have any promo going on?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 839, "text": "Check it for me", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 840, "text": "Good day", "labels": ["GENERAL_CHAT"], "vertical": "logistics", "is_multilabel": false}
+{"id": 841, "text": "Was it successful?", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 842, "text": "Check the status of my last order", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 843, "text": "God bless you, thank you", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 844, "text": "Something went wrong with mine", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 845, "text": "I need a men's perfume as a gift", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 846, "text": "Could you please connect me to a human representative?", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 847, "text": "working hours?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 848, "text": "Do you offer door-to-door delivery?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 849, "text": "una SDK dey support Python?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 850, "text": "What is your rate for shipping to Abuja from Lagos?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 851, "text": "How many API requests did I make today?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 852, "text": "Can I connect to Slack?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 853, "text": "My order thing", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 854, "text": "my order number na 55221, abeg check am", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 855, "text": "i dey wait for my delivery since yesterday, any update?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 856, "text": "How long does the free trial last?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 857, "text": "you sabi pidgin?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 858, "text": "Which plan includes analytics?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 859, "text": "How long does delivery take and do you have Samsung A54 in stock?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 860, "text": "What is your return window and do you have iPhones in stock?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 861, "text": "What are your business hours?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 862, "text": "Check if order 6623 shipped, if not I want a refund and to speak to someone", "labels": ["ACTION", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 863, "text": "Show me gaming laptops under 400000 naira", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 864, "text": "e get any failed charge on my account?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 865, "text": "Which AI model are you?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 866, "text": "My tracking link is not working, check manually", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 867, "text": "Is there a free tier and what does the pro plan include?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 868, "text": "i need something wey fit 20 person team, which plan?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 869, "text": "What is your policy if delivery fails?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 870, "text": "package no come, please check order 8899", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 871, "text": "Just browsing around", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 872, "text": "Does the pro plan include API access?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 873, "text": "How long does withdrawal take?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 874, "text": "I need to talk to someone right now", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 875, "text": "How do I report a bad seller?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 876, "text": "Hello, how much is shipping to Kano?", "labels": ["GENERAL_CHAT", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 877, "text": "Did it go through?", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 878, "text": "Thanks a lot", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 879, "text": "Okay, thanks bye", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 880, "text": "There's an issue, please get me a human", "labels": ["CLARIFICATION", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 881, "text": "What documents are needed for international shipment?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 882, "text": "I want to upgrade my plan and also check my current usage", "labels": ["COMMERCE", "ACTION"], "vertical": "saas", "is_multilabel": true}
+{"id": 883, "text": "Show me all available plans and their prices", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 884, "text": "nobody dey help me since morning, this na poor service", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 885, "text": "Show me phones under 100k and also update me on my pending order", "labels": ["COMMERCE", "ACTION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 886, "text": "card fee?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 887, "text": "Any ankara fabric on sale?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 888, "text": "Can I schedule a pickup?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 889, "text": "Is it ready?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 890, "text": "Do you offer free shipping?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 891, "text": "my parcel suppose reach since yesterday, check am", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 892, "text": "Is my money insured?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 893, "text": "How do I report a bug?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 894, "text": "wetin go happen if I no renew my subscription?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 895, "text": "Show me men's shirts in XL", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 896, "text": "Sorted, thank you", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 897, "text": "Track my order 9010 because I'm tired of waiting and I want a human", "labels": ["ACTION", "ESCALATION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 898, "text": "What can I ask you?", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 899, "text": "Do you provide packaging materials?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 900, "text": "What are your plans and which one is best for a small team?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "saas", "is_multilabel": true}
+{"id": 901, "text": "Can I insure my shipment?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 902, "text": "Has my package been picked up from the sender?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 903, "text": "I don't want to chat, I want to call someone", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 904, "text": "What are the requirements to sell on your platform?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 905, "text": "How do I unblock my card?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 906, "text": "My package was supposed to arrive yesterday", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 907, "text": "kindly confirm my payment status", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 908, "text": "I need a gift for my mum, budget 10000", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 909, "text": "My money was deducted and the order never came", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 910, "text": "I want to buy a TV, what do you recommend?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 911, "text": "What is your escalation process? I want to go through it immediately", "labels": ["KNOWLEDGE", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 912, "text": "What keyboards do you have?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 913, "text": "My account issue from before", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 914, "text": "Thank you jare", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 915, "text": "Do you have a Zapier integration?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 916, "text": "What stationery do you have in bulk?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 917, "text": "Did my payment go through?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 918, "text": "i get problem", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 919, "text": "Update me on order placed last Thursday", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 920, "text": "I need to order something and also complain about an old order", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 921, "text": "What happens if my BVN is not verified?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 922, "text": "Check if my salary has come in", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 923, "text": "What is your warranty policy?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 924, "text": "This is fraud, I am reporting you", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 925, "text": "Are you a robot?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 926, "text": "e don do me somehow", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 927, "text": "abeg this na emergency, my account balance disappear", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 928, "text": "How do I delete my account?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 929, "text": "Nothing is working", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 930, "text": "Where exactly is my delivery right now?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 931, "text": "Do gift cards expire?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 932, "text": "Your promises are not being kept", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 933, "text": "check if my team member don join", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 934, "text": "Please remove it", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 935, "text": "I want my money back", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 936, "text": "What are your loan products?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 937, "text": "abeg check if my transfer don go through", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 938, "text": "How do I change my transaction PIN?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 939, "text": "Do you have a business loan?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 940, "text": "What laptops do you have for students?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 941, "text": "I am going to report to CBN", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 942, "text": "Bros, how e dey?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 943, "text": "I want to cancel and also check my balance", "labels": ["CLARIFICATION", "ACTION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 944, "text": "Which plan allows custom domains?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 945, "text": "pls check my order status", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 946, "text": "Is there a hold on my account?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 947, "text": "How early do Black Friday deals start?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 948, "text": "Which of your products is best for short term savings?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 949, "text": "you be AI or human?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 950, "text": "una deliver to all states?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 951, "text": "How do I redeem my loyalty points?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 952, "text": "Show me air conditioners", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 953, "text": "What interest rate do you pay on locked savings?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 954, "text": "How much is pickup plus delivery within Lagos?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 955, "text": "I want to sue you people", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 956, "text": "na which TV brand e get the best warranty?", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 957, "text": "Was my transfer successful?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 958, "text": "My account thing", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 959, "text": "Hello, I'm new here", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 960, "text": "What is the enterprise plan price?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 961, "text": "Good afternoon", "labels": ["GENERAL_CHAT"], "vertical": "logistics", "is_multilabel": false}
+{"id": 962, "text": "e show error", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 963, "text": "Show me baby diapers", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 964, "text": "Where is my shipment and I need to speak to someone urgently", "labels": ["ACTION", "ESCALATION"], "vertical": "logistics", "is_multilabel": true}
+{"id": 965, "text": "Is my payment done? If not escalate this because it's affecting my business", "labels": ["ACTION", "ESCALATION"], "vertical": "saas", "is_multilabel": true}
+{"id": 966, "text": "Track order ORD-5512 and what is the replacement policy?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 967, "text": "Do you ship fragile items?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 968, "text": "What's the update?", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 969, "text": "Is my subscription still active?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 970, "text": "Stop the current one", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 971, "text": "What documents do I need to register?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 972, "text": "Someone made unauthorized transactions on my account", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 973, "text": "I want a full refund immediately", "labels": ["ESCALATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 974, "text": "Has my package cleared customs?", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 975, "text": "abeg show me phone wey get long battery life", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 976, "text": "How many days do I have to return an item?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 977, "text": "How do I write a product review?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 978, "text": "wetin be the rate to send package from PH to Lagos?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 979, "text": "I placed an order 3 days ago, where is it?", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 980, "text": "i wan close my account, wetin go happen to my money?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 981, "text": "Hello", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 982, "text": "Is it still available?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 983, "text": "That error I mentioned", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 984, "text": "refund?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 985, "text": "I need a good quality power bank", "labels": ["COMMERCE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 986, "text": "My thing isn't working", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 987, "text": "There is an issue with my salary payment and it's urgent", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 988, "text": "How do I withdraw to my bank account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 989, "text": "How do I open an account?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 990, "text": "Hello o", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 991, "text": "Will come back if I need more", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 992, "text": "what's included in enterprise plan", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 993, "text": "Do you have a bulk purchase option?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 994, "text": "What plan is best for 5 users, check if my current plan supports more seats, and what's the upgrade cost", "labels": ["COMMERCE", "KNOWLEDGE", "ACTION"], "vertical": "saas", "is_multilabel": true}
+{"id": 995, "text": "Why was I charged twice?", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 996, "text": "oga, una get support on weekends?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 997, "text": "na urgent matter, package wey contain medicine don missing", "labels": ["ESCALATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 998, "text": "I have been charged twice and nobody is helping me", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 999, "text": "How do I arrange a pickup from my location?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 1000, "text": "I ordered number", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1001, "text": "Update me", "labels": ["CLARIFICATION"], "vertical": "logistics", "is_multilabel": false}
+{"id": 1002, "text": "abeg sort am", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1003, "text": "wetin be the daily transfer limit?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1004, "text": "Thank you", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1005, "text": "What is the interest rate on savings?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1006, "text": "What is the maximum weight per package?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 1007, "text": "My previous complaint", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1008, "text": "Is there any failed payment on my account?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 1009, "text": "Nothing, just testing", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 1010, "text": "Check my last debit on this account", "labels": ["ACTION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1011, "text": "Compare the starter and business plans for me", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 1012, "text": "Good morning, please check my order status", "labels": ["GENERAL_CHAT", "ACTION"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 1013, "text": "Check my balance and also explain your transfer fees", "labels": ["CLARIFICATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1014, "text": "Let me think about it", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1015, "text": "How much to ship a TV from Lagos to Enugu?", "labels": ["COMMERCE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 1016, "text": "What plan do I need for API access?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 1017, "text": "somebody enter my account, help me freeze am now", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1018, "text": "Has my colleague accepted the team invite?", "labels": ["ACTION"], "vertical": "saas", "is_multilabel": false}
+{"id": 1019, "text": "What's the difference between the basic and pro plan?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 1020, "text": "Still the same problem", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 1021, "text": "I am respectfully requesting to speak with senior management", "labels": ["ESCALATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 1022, "text": "i don report una go CBN already", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1023, "text": "Can a third party collect on my behalf?", "labels": ["KNOWLEDGE"], "vertical": "logistics", "is_multilabel": false}
+{"id": 1024, "text": "Hiya", "labels": ["GENERAL_CHAT"], "vertical": "saas", "is_multilabel": false}
+{"id": 1025, "text": "Show me your savings plans and also check my wallet balance", "labels": ["COMMERCE", "ACTION"], "vertical": "fintech", "is_multilabel": true}
+{"id": 1026, "text": "wetin I go do?", "labels": ["CLARIFICATION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1027, "text": "What can you do?", "labels": ["GENERAL_CHAT"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1028, "text": "Do you ship internationally?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1029, "text": "I want to buy one but I'm not sure which", "labels": ["CLARIFICATION", "COMMERCE"], "vertical": "ecommerce", "is_multilabel": true}
+{"id": 1030, "text": "What are your savings products and what rate do you offer?", "labels": ["KNOWLEDGE", "COMMERCE"], "vertical": "fintech", "is_multilabel": true}
+{"id": 1031, "text": "which one better, standard or premium?", "labels": ["COMMERCE"], "vertical": "saas", "is_multilabel": false}
+{"id": 1032, "text": "Do you restock sold-out items?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1033, "text": "Can I change my delivery address after ordering?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1034, "text": "Delete that", "labels": ["CLARIFICATION"], "vertical": "saas", "is_multilabel": false}
+{"id": 1035, "text": "I want to invest 500000 naira, what do you recommend?", "labels": ["COMMERCE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1036, "text": "please confirm if my order don ship", "labels": ["ACTION"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1037, "text": "i wan lodge formal complaint", "labels": ["ESCALATION"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1038, "text": "Is my subscription active and what happens when it expires?", "labels": ["ACTION", "KNOWLEDGE"], "vertical": "saas", "is_multilabel": true}
+{"id": 1039, "text": "What is your API rate limit?", "labels": ["KNOWLEDGE"], "vertical": "saas", "is_multilabel": false}
+{"id": 1040, "text": "How do I fund my wallet?", "labels": ["KNOWLEDGE"], "vertical": "fintech", "is_multilabel": false}
+{"id": 1041, "text": "Do you deliver to Kano?", "labels": ["KNOWLEDGE"], "vertical": "ecommerce", "is_multilabel": false}
+{"id": 1042, "text": "Check the status of my shipment", "labels": ["ACTION"], "vertical": "logistics", "is_multilabel": false}

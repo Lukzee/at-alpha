@@ -1,0 +1,1043 @@
+id,text,labels,vertical,is_multilabel
+1,Can I upgrade my plan later?,KNOWLEDGE,saas,False
+2,I'm going to FCCPC with this complaint,ESCALATION,ecommerce,False
+3,Fix this for me,CLARIFICATION,saas,False
+4,wetin happen to shipment NG5566?,ACTION,logistics,False
+5,I would like to formally register my dissatisfaction,ESCALATION,saas,False
+6,My app shows delivered but I never received anything,ACTION,ecommerce,False
+7,I'm just browsing,GENERAL_CHAT,ecommerce,False
+8,Please provide your complete refund terms,KNOWLEDGE,ecommerce,False
+9,"i don wait long enough, i need answer now",ESCALATION,fintech,False
+10,Something went wrong,CLARIFICATION,fintech,False
+11,Show me my last 5 transactions,ACTION,fintech,False
+12,Do you price match?,KNOWLEDGE,ecommerce,False
+13,My card was used without my permission,ESCALATION,fintech,False
+14,i need an update on my shipment asap,ACTION,logistics,False
+15,I want to stop it,CLARIFICATION,saas,False
+16,Check order TK-5512 for me,ACTION,ecommerce,False
+17,Connect me to a real person,ESCALATION,ecommerce,False
+18,Do you integrate with Google Workspace?,KNOWLEDGE,saas,False
+19,delivery time?,KNOWLEDGE,logistics,False
+20,Do you offer dedicated support for enterprise?,KNOWLEDGE,saas,False
+21,I need a recommendation for my use case,COMMERCE,saas,False
+22,"una go hear from me, dis na not acceptable",ESCALATION,ecommerce,False
+23,wetin be una loan interest rate?,COMMERCE,fintech,False
+24,What is my current usage this month?,ACTION,saas,False
+25,"Good afternoon, I'm back",GENERAL_CHAT,ecommerce,False
+26,Do you have a drop-off location near me?,KNOWLEDGE,logistics,False
+27,You seem smart,GENERAL_CHAT,saas,False
+28,How many API calls have I used this month?,ACTION,saas,False
+29,Do you have a subscription plan for regular senders?,COMMERCE,logistics,False
+30,Please connect me to your technical support team directly,ESCALATION,saas,False
+31,What gaming accessories do you have?,COMMERCE,ecommerce,False
+32,This is cool,GENERAL_CHAT,saas,False
+33,Please pass me to someone who can actually resolve this,ESCALATION,saas,False
+34,Goodbye,GENERAL_CHAT,logistics,False
+35,Hey there,GENERAL_CHAT,saas,False
+36,e fail,CLARIFICATION,fintech,False
+37,Do you have a mutual fund product?,COMMERCE,fintech,False
+38,What happens if I send to a wrong account?,KNOWLEDGE,fintech,False
+39,Do you have express delivery packages?,COMMERCE,logistics,False
+40,Can I export my data?,KNOWLEDGE,saas,False
+41,Where can I find the changelog?,KNOWLEDGE,saas,False
+42,I suspect fraud on my account,ESCALATION,fintech,False
+43,Confirm my transfer to Access Bank this morning,ACTION,fintech,False
+44,Is there a limit on API calls per month?,KNOWLEDGE,saas,False
+45,"You're amazing, thanks",GENERAL_CHAT,ecommerce,False
+46,Recommend the best savings plan and also show me my current balance,"COMMERCE,ACTION",fintech,True
+47,What is the cheapest plan with API access?,COMMERCE,saas,False
+48,What corporate shipping package do you have and track my last shipment?,"COMMERCE,ACTION",logistics,True
+49,"E don do, thanks",GENERAL_CHAT,ecommerce,False
+50,Is there a card maintenance fee?,KNOWLEDGE,fintech,False
+51,"That's it for today, bye!",GENERAL_CHAT,saas,False
+52,Do you ship to Abuja?,KNOWLEDGE,ecommerce,False
+53,What file formats do you support?,KNOWLEDGE,saas,False
+54,e possible to do installment payment?,KNOWLEDGE,ecommerce,False
+55,Compare your loan options,COMMERCE,fintech,False
+56,How do I track my delivery?,KNOWLEDGE,ecommerce,False
+57,What happens to my data if I cancel?,KNOWLEDGE,saas,False
+58,which savings plan give highest interest?,COMMERCE,fintech,False
+59,wetin be una refund policy and una still get that black bag?,"KNOWLEDGE,COMMERCE",ecommerce,True
+60,Do you have a plan for startups?,COMMERCE,saas,False
+61,Do you have this bag in black?,COMMERCE,ecommerce,False
+62,How do I invite team members?,KNOWLEDGE,saas,False
+63,Give me the escalation email of your team,ESCALATION,saas,False
+64,"Hello, what are your loan options, and also check what I currently owe?","GENERAL_CHAT,COMMERCE,ACTION",fintech,True
+65,Show me all transactions from this week,ACTION,fintech,False
+66,Do you wrap gifts?,KNOWLEDGE,ecommerce,False
+67,Is there a desktop app available?,KNOWLEDGE,saas,False
+68,"Check my balance, recommend a savings plan, and what's the minimum deposit?","ACTION,COMMERCE,KNOWLEDGE",fintech,True
+69,"How far, what be your transfer limit?","GENERAL_CHAT,KNOWLEDGE",fintech,True
+70,The amount was,CLARIFICATION,fintech,False
+71,abeg connect me to customer service rep,ESCALATION,ecommerce,False
+72,You're very helpful,GENERAL_CHAT,ecommerce,False
+73,Is there any pending transaction on my account?,ACTION,fintech,False
+74,"e don do, thanks my guy",GENERAL_CHAT,ecommerce,False
+75,I feel deceived by your company,ESCALATION,fintech,False
+76,"I need to ship 50 packages monthly, do you have corporate pricing?",COMMERCE,logistics,False
+77,Where can I find the documentation?,KNOWLEDGE,saas,False
+78,Remove it,CLARIFICATION,saas,False
+79,"My entire team cannot access the platform, this is urgent",ESCALATION,saas,False
+80,Tell me about your delivery options and how much to ship 2kg to Abuja,"KNOWLEDGE,COMMERCE",logistics,True
+81,"The cancellation, how does it work exactly?","CLARIFICATION,KNOWLEDGE",saas,True
+82,I want to cancel,CLARIFICATION,ecommerce,False
+83,Check that thing from before and tell me the status,"CLARIFICATION,ACTION",logistics,True
+84,Can I get a salary advance?,COMMERCE,fintech,False
+85,"I want to do the return thing, how does it work?","CLARIFICATION,KNOWLEDGE",ecommerce,True
+86,I need to know if my order has left the warehouse,ACTION,ecommerce,False
+87,Where is my order and what is your return policy if it arrives damaged?,"ACTION,KNOWLEDGE",ecommerce,True
+88,What's your claims process and how much to insure a 5kg package?,"KNOWLEDGE,COMMERCE",logistics,True
+89,Is training available for new users?,KNOWLEDGE,saas,False
+90,"Heyy, how far?",GENERAL_CHAT,ecommerce,False
+91,"That account thing, what's the policy around it?","CLARIFICATION,KNOWLEDGE",fintech,True
+92,Has my order been shipped yet?,ACTION,ecommerce,False
+93,Do you have a wishlist feature?,KNOWLEDGE,ecommerce,False
+94,What is the transfer limit per day?,KNOWLEDGE,fintech,False
+95,how many days i get to return item wey no work,KNOWLEDGE,ecommerce,False
+96,I want to send money and also know my balance first,CLARIFICATION,fintech,False
+97,Can I pick up my order from a store?,KNOWLEDGE,ecommerce,False
+98,"Omo, how far?",GENERAL_CHAT,ecommerce,False
+99,I'm stuck,CLARIFICATION,saas,False
+100,Do you ship to all 36 states?,KNOWLEDGE,logistics,False
+101,Check if my money transferred because nobody is helping me and I want a human,"ACTION,ESCALATION",fintech,True
+102,Do you sell dollar bonds?,COMMERCE,fintech,False
+103,Any deals on electronics today?,COMMERCE,ecommerce,False
+104,Show me microwave ovens,COMMERCE,ecommerce,False
+105,What do I do if I forget my PIN?,KNOWLEDGE,fintech,False
+106,Could you please arrange a callback from a supervisor?,ESCALATION,ecommerce,False
+107,The order I mentioned,CLARIFICATION,ecommerce,False
+108,Cancel please,CLARIFICATION,ecommerce,False
+109,Can I get a custom contract?,KNOWLEDGE,saas,False
+110,How do I reset my transaction PIN?,KNOWLEDGE,fintech,False
+111,My account was hacked,ESCALATION,fintech,False
+112,Do you have a fixed deposit product?,COMMERCE,fintech,False
+113,"I want to surprise my girlfriend, budget 20000",COMMERCE,ecommerce,False
+114,how long international shipping take?,KNOWLEDGE,logistics,False
+115,Tell me the price and also if it comes in red,CLARIFICATION,ecommerce,False
+116,I want to change it,CLARIFICATION,ecommerce,False
+117,Show me solar panels,COMMERCE,ecommerce,False
+118,Please reverse this,CLARIFICATION,fintech,False
+119,How do I close my account?,KNOWLEDGE,fintech,False
+120,What is the refund process? Because I've been trying to get mine for 6 weeks,"KNOWLEDGE,ESCALATION",ecommerce,True
+121,What is your SLA for enterprise customers?,KNOWLEDGE,saas,False
+122,I need real-time location of my delivery,ACTION,ecommerce,False
+123,thanks joor,GENERAL_CHAT,ecommerce,False
+124,Show me earbuds under 10000 naira,COMMERCE,ecommerce,False
+125,"This has affected my business, I need compensation",ESCALATION,saas,False
+126,Can I get a statement for tax purposes?,KNOWLEDGE,fintech,False
+127,"very helpful, Allah ya sa albarka",GENERAL_CHAT,ecommerce,False
+128,Show me women's shoes size 40,COMMERCE,ecommerce,False
+129,"I've tried everything, nothing is working",ESCALATION,saas,False
+130,"Noted, thank you",GENERAL_CHAT,fintech,False
+131,Did my card get charged this month?,ACTION,saas,False
+132,Your agent was rude and unprofessional,ESCALATION,ecommerce,False
+133,Show me dumbbells,COMMERCE,ecommerce,False
+134,Transfer it,CLARIFICATION,fintech,False
+135,What programming languages does your SDK support?,KNOWLEDGE,saas,False
+136,The last subscription situation,CLARIFICATION,saas,False
+137,How does your auto-save feature work?,KNOWLEDGE,fintech,False
+138,The product situation,CLARIFICATION,ecommerce,False
+139,Is there a size limit for packages?,KNOWLEDGE,logistics,False
+140,"A package worth 500,000 naira is missing",ESCALATION,logistics,False
+141,"Hello, anyone available?",GENERAL_CHAT,saas,False
+142,Do you track deliveries in real time?,KNOWLEDGE,logistics,False
+143,I need a printer for an office,COMMERCE,ecommerce,False
+144,wetin I go do if my package no deliver?,KNOWLEDGE,logistics,False
+145,Track two shipments: NG1122 and NG3344,ACTION,logistics,False
+146,"okay na, e don do",GENERAL_CHAT,ecommerce,False
+147,Where is my order?,ACTION,ecommerce,False
+148,"My tracking number is LG-4490, where is it?",ACTION,logistics,False
+149,"Great, I'll try that",GENERAL_CHAT,saas,False
+150,No one has gotten back to me after 5 emails,ESCALATION,saas,False
+151,How do I get a waybill?,KNOWLEDGE,logistics,False
+152,Is my shipment out for delivery today?,ACTION,logistics,False
+153,How long do you keep backups?,KNOWLEDGE,saas,False
+154,I have a legal matter that requires your compliance team,ESCALATION,saas,False
+155,How long does delivery take?,KNOWLEDGE,ecommerce,False
+156,Can I pause my subscription?,KNOWLEDGE,saas,False
+157,Is there a plan with unlimited storage?,COMMERCE,saas,False
+158,"this your service na rubbish, i want manager",ESCALATION,ecommerce,False
+159,"abeg this is urgent, my account don hack",ESCALATION,fintech,False
+160,Did the rider attempt delivery today?,ACTION,logistics,False
+161,How do I get a proof of delivery?,KNOWLEDGE,logistics,False
+162,Sort this out please,CLARIFICATION,fintech,False
+163,Check my account balance and how long does a transfer take?,"ACTION,KNOWLEDGE",fintech,True
+164,Do you have an offline mode?,KNOWLEDGE,saas,False
+165,Please help ASAP,CLARIFICATION,fintech,False
+166,Do you have a physical card?,KNOWLEDGE,fintech,False
+167,transfer limit?,KNOWLEDGE,fintech,False
+168,Hello! I need some help,GENERAL_CHAT,ecommerce,False
+169,How many points do I earn per purchase?,KNOWLEDGE,ecommerce,False
+170,Do you require a signature on delivery?,KNOWLEDGE,logistics,False
+171,Any inverter battery below 80000 naira?,COMMERCE,ecommerce,False
+172,How do I get the stuff?,CLARIFICATION,ecommerce,False
+173,you dey available for night?,GENERAL_CHAT,saas,False
+174,Sup,GENERAL_CHAT,ecommerce,False
+175,Interesting chat,GENERAL_CHAT,saas,False
+176,How do I apply a discount code?,KNOWLEDGE,ecommerce,False
+177,Do you like your job?,GENERAL_CHAT,saas,False
+178,How do I set up webhooks?,KNOWLEDGE,saas,False
+179,What happens when my trial ends?,KNOWLEDGE,saas,False
+180,How do I enable dark mode?,KNOWLEDGE,saas,False
+181,Compare your delivery options for me,COMMERCE,logistics,False
+182,Do I need to package the item myself?,KNOWLEDGE,logistics,False
+183,What is your cutoff time for same-day pickup?,KNOWLEDGE,logistics,False
+184,Do you have a dollar savings account?,COMMERCE,fintech,False
+185,Do you deliver on public holidays?,KNOWLEDGE,logistics,False
+186,I accidentally sent a large sum to the wrong person,ESCALATION,fintech,False
+187,Please clarify your late delivery compensation policy,KNOWLEDGE,logistics,False
+188,How many API calls left this month and what's the overage charge?,"ACTION,KNOWLEDGE",saas,True
+189,What's the cheapest option to ship 5kg?,COMMERCE,logistics,False
+190,What is your refund policy because I want to make a formal complaint about my order,"KNOWLEDGE,ESCALATION",ecommerce,True
+191,How do I know if a seller is verified?,KNOWLEDGE,ecommerce,False
+192,Same issue as before,CLARIFICATION,saas,False
+193,"Hey, what is my subscription renewal date?","GENERAL_CHAT,ACTION",saas,True
+194,What is my available credit limit?,ACTION,fintech,False
+195,"Good morning, show me your best deals today","GENERAL_CHAT,COMMERCE",ecommerce,True
+196,Show me mechanical keyboards,COMMERCE,ecommerce,False
+197,What exactly are you able to help with?,GENERAL_CHAT,saas,False
+198,Do you provide audit logs?,KNOWLEDGE,saas,False
+199,Is there a limit on how many projects I can create?,KNOWLEDGE,saas,False
+200,Emergency: wrong account credited with my company's payroll,ESCALATION,fintech,False
+201,Do you offer same-day delivery?,KNOWLEDGE,ecommerce,False
+202,I want to buy school supplies for my kids,COMMERCE,ecommerce,False
+203,na AI be this?,GENERAL_CHAT,ecommerce,False
+204,I need to speak to a manager,ESCALATION,ecommerce,False
+205,Do you have feelings?,GENERAL_CHAT,saas,False
+206,How do I get my account statement?,KNOWLEDGE,fintech,False
+207,I am not happy with this at all,ESCALATION,ecommerce,False
+208,Check how much storage I have used,ACTION,saas,False
+209,nothing dey show,CLARIFICATION,saas,False
+210,How do I dispute a transaction?,KNOWLEDGE,fintech,False
+211,make it work na,CLARIFICATION,saas,False
+212,There's a problem,CLARIFICATION,fintech,False
+213,Show me my last transaction and explain the transfer charge,"ACTION,KNOWLEDGE",fintech,True
+214,Can you speak Yoruba?,GENERAL_CHAT,ecommerce,False
+215,I need a good modem for my small office,COMMERCE,ecommerce,False
+216,Was the payment to Zenith Bank successful?,ACTION,fintech,False
+217,This doesn't work,CLARIFICATION,saas,False
+218,I want the best phone camera below 150k,COMMERCE,ecommerce,False
+219,How do I contact support?,KNOWLEDGE,saas,False
+220,"Alright, I'm good now",GENERAL_CHAT,saas,False
+221,I want to buy baby formula,COMMERCE,ecommerce,False
+222,make I know if item authentic before I buy,KNOWLEDGE,ecommerce,False
+223,Show me party supplies,COMMERCE,ecommerce,False
+224,"You've been very patient, thanks",GENERAL_CHAT,saas,False
+225,How do I send a package from Lagos to London?,KNOWLEDGE,logistics,False
+226,How much is it and which should I pick?,"CLARIFICATION,COMMERCE",saas,True
+227,Check my account balance please,ACTION,fintech,False
+228,Show me washing machines,COMMERCE,ecommerce,False
+229,Do you offer bulk shipping discounts?,KNOWLEDGE,logistics,False
+230,OK I'm done for now,GENERAL_CHAT,ecommerce,False
+231,What is the status of my delivery?,ACTION,ecommerce,False
+232,Do you have weekend pickup?,KNOWLEDGE,logistics,False
+233,Can I use the API without a paid plan?,KNOWLEDGE,saas,False
+234,What's your cheapest plan?,COMMERCE,saas,False
+235,I wan buy and return at the same time,CLARIFICATION,ecommerce,False
+236,What is the charge for USSD transactions?,KNOWLEDGE,fintech,False
+237,How do I send a fragile item safely?,KNOWLEDGE,logistics,False
+238,Confirm if order 7841 has been dispatched,ACTION,ecommerce,False
+239,Reset it,CLARIFICATION,saas,False
+240,Do you have flash sales?,KNOWLEDGE,ecommerce,False
+241,Good evening,GENERAL_CHAT,ecommerce,False
+242,I can't do it,CLARIFICATION,saas,False
+243,Confirm this,CLARIFICATION,fintech,False
+244,"this na pure nonsense, manager come out",ESCALATION,ecommerce,False
+245,wetin you fit help me do?,GENERAL_CHAT,ecommerce,False
+246,"Perfect, thanks",GENERAL_CHAT,fintech,False
+247,How long does a reversal take?,KNOWLEDGE,fintech,False
+248,Ẹ káàárọ̀,GENERAL_CHAT,ecommerce,False
+249,What is the charge for international transfers?,KNOWLEDGE,fintech,False
+250,How do I change my billing email?,KNOWLEDGE,saas,False
+251,What happens to my money if I close my account?,KNOWLEDGE,fintech,False
+252,What is my current balance?,ACTION,fintech,False
+253,You understand me better than the last chatbot I used,GENERAL_CHAT,ecommerce,False
+254,What are you able to do exactly?,GENERAL_CHAT,ecommerce,False
+255,The issue I reported,CLARIFICATION,saas,False
+256,What investment options do you offer?,COMMERCE,fintech,False
+257,"I need urgent help, this is an emergency",ESCALATION,fintech,False
+258,I want to buy something but don't know what to pick,COMMERCE,ecommerce,False
+259,you be robot or human?,GENERAL_CHAT,ecommerce,False
+260,Compare your savings plans,COMMERCE,fintech,False
+261,Check the status of my downgrade request,ACTION,saas,False
+262,Something is wrong and I need to speak to someone now,"CLARIFICATION,ESCALATION",fintech,True
+263,"una take my money do nothing, this na scam",ESCALATION,fintech,False
+264,Can I request a specific delivery time?,KNOWLEDGE,logistics,False
+265,Tell me something interesting,GENERAL_CHAT,ecommerce,False
+266,How do I enable SSO?,KNOWLEDGE,saas,False
+267,Your system debited me without delivering anything,ESCALATION,ecommerce,False
+268,Sannu,GENERAL_CHAT,ecommerce,False
+269,wetin be the most popular plan wey people dey buy?,COMMERCE,saas,False
+270,It's been 3 months and my refund hasn't come,ESCALATION,ecommerce,False
+271,show me ankara fabric wey go match navy blue,COMMERCE,ecommerce,False
+272,How much did I spend last month?,ACTION,fintech,False
+273,Do you accept frozen or perishable items?,KNOWLEDGE,logistics,False
+274,I want to buy a projector,COMMERCE,ecommerce,False
+275,What happened to it?,CLARIFICATION,ecommerce,False
+276,Can I receive money from abroad?,KNOWLEDGE,fintech,False
+277,"I want to ship 10 boxes regularly, any discount?",COMMERCE,logistics,False
+278,What's the status?,CLARIFICATION,logistics,False
+279,Do you accept USSD payment?,KNOWLEDGE,ecommerce,False
+280,How do I use a voucher code?,KNOWLEDGE,ecommerce,False
+281,"i need something wey i fit use for cooking, budget 30k",COMMERCE,ecommerce,False
+282,check my order and connect me to agent because this is urgent,"ACTION,ESCALATION",ecommerce,True
+283,What happens if my item arrives damaged?,KNOWLEDGE,ecommerce,False
+284,Howdy,GENERAL_CHAT,saas,False
+285,I want to do the thing,CLARIFICATION,ecommerce,False
+286,"I have 2 million naira to invest, what do you suggest?",COMMERCE,fintech,False
+287,api limit?,KNOWLEDGE,saas,False
+288,How do I transfer account ownership?,KNOWLEDGE,saas,False
+289,I want to compare your shipping tiers,COMMERCE,logistics,False
+290,Do you offer white-labeling?,KNOWLEDGE,saas,False
+291,What is your data retention policy?,KNOWLEDGE,saas,False
+292,abeg wetin be my balance for savings wallet?,ACTION,fintech,False
+293,Do you sell treasury bills?,COMMERCE,fintech,False
+294,Do you accept Paystack or Flutterwave?,KNOWLEDGE,saas,False
+295,How fast can you respond?,GENERAL_CHAT,saas,False
+296,I'm just waiting for my delivery so I'm chatting,GENERAL_CHAT,ecommerce,False
+297,"Good morning, how are you today?",GENERAL_CHAT,saas,False
+298,Has it been approved?,CLARIFICATION,fintech,False
+299,how to get invoice for my subscription,KNOWLEDGE,saas,False
+300,I want to buy a phone and also track my last order,CLARIFICATION,ecommerce,False
+301,The thing that failed,CLARIFICATION,fintech,False
+302,What standing desks do you have?,COMMERCE,ecommerce,False
+303,Great UI by the way,GENERAL_CHAT,saas,False
+304,Do you offer third-party logistics services?,KNOWLEDGE,logistics,False
+305,Give me an update on shipment AB1234,ACTION,logistics,False
+306,It failed,CLARIFICATION,fintech,False
+307,How do I generate an API key?,KNOWLEDGE,saas,False
+308,Kindly furnish me with details on your enterprise pricing,KNOWLEDGE,saas,False
+309,recommend furniture for a small living room,COMMERCE,ecommerce,False
+310,My account shows zero balance but I had funds,ESCALATION,fintech,False
+311,Like I said,CLARIFICATION,ecommerce,False
+312,abeg track this number for me: LG9922,ACTION,logistics,False
+313,I need exercise equipment for home,COMMERCE,ecommerce,False
+314,Shipment LGS-0041 status please,ACTION,logistics,False
+315,I need to speak with your data protection officer,ESCALATION,saas,False
+316,I need this resolved today or I'm leaving your platform,ESCALATION,saas,False
+317,I appreciate the help but I really need to speak to a person,ESCALATION,fintech,False
+318,Do you have a trial for the enterprise plan?,COMMERCE,saas,False
+319,I have been a loyal customer and this is how you treat me,ESCALATION,ecommerce,False
+320,Is my data secure?,KNOWLEDGE,saas,False
+321,Can I set a savings goal?,KNOWLEDGE,fintech,False
+322,I need information,CLARIFICATION,saas,False
+323,I want a plan that includes onboarding help,COMMERCE,saas,False
+324,When does my subscription expire?,ACTION,saas,False
+325,What is the charge for sending money?,KNOWLEDGE,fintech,False
+326,Can I share reports with people outside my team?,KNOWLEDGE,saas,False
+327,What savings plan gives the best returns?,COMMERCE,fintech,False
+328,Track my shipment and what happens if it gets lost?,"ACTION,KNOWLEDGE",logistics,True
+329,Where are your servers located?,KNOWLEDGE,saas,False
+330,Can you understand pidgin?,GENERAL_CHAT,ecommerce,False
+331,"i send money, e don reach the person?",ACTION,fintech,False
+332,Tell me your prices and also check if my last payment worked,CLARIFICATION,saas,False
+333,I want to return it,CLARIFICATION,ecommerce,False
+334,Check if my team member has accepted the invite,ACTION,saas,False
+335,What kind of questions can you answer?,GENERAL_CHAT,fintech,False
+336,I'd prefer to speak with a person about this,ESCALATION,saas,False
+337,Get me a human agent now,ESCALATION,saas,False
+338,I will post this on Twitter if nobody helps me,ESCALATION,ecommerce,False
+339,Do you remember our past conversations?,GENERAL_CHAT,saas,False
+340,e no dey show anything,CLARIFICATION,saas,False
+341,how I go block my card if I lose am?,KNOWLEDGE,fintech,False
+342,What card gives the most cashback?,COMMERCE,fintech,False
+343,How do I file a claim for a delayed shipment?,KNOWLEDGE,logistics,False
+344,Show me natural hair products,COMMERCE,ecommerce,False
+345,Can I restore deleted data?,KNOWLEDGE,saas,False
+346,I'll come back later,GENERAL_CHAT,saas,False
+347,How many users can I add to my account?,KNOWLEDGE,saas,False
+348,I want to report a scam,ESCALATION,fintech,False
+349,"My order number is 45672, please check it",ACTION,ecommerce,False
+350,Is there role-based access control?,KNOWLEDGE,saas,False
+351,How do I block my card?,KNOWLEDGE,fintech,False
+352,Do you offer nonprofit pricing?,KNOWLEDGE,saas,False
+353,Can you handle complaints?,GENERAL_CHAT,ecommerce,False
+354,"What savings plan is best, what's my current balance, and how do I transfer between plans","COMMERCE,ACTION,KNOWLEDGE",fintech,True
+355,Let me talk to the owner of this company,ESCALATION,saas,False
+356,i go report this matter for social media,ESCALATION,ecommerce,False
+357,I want to return the recent one,CLARIFICATION,ecommerce,False
+358,"Hi, can you check my balance?","GENERAL_CHAT,ACTION",fintech,True
+359,Is my parcel in Lagos or Abuja yet?,ACTION,logistics,False
+360,I need a good office chair,COMMERCE,ecommerce,False
+361,e possible to collect order for your office?,KNOWLEDGE,ecommerce,False
+362,I sent a message about,CLARIFICATION,saas,False
+363,What's the weather like?,GENERAL_CHAT,ecommerce,False
+364,Are all your electronics brand new?,KNOWLEDGE,ecommerce,False
+365,wetin be the forex rate today?,KNOWLEDGE,fintech,False
+366,Maybe later,GENERAL_CHAT,ecommerce,False
+367,wetin be the difference between free and paid plan,KNOWLEDGE,saas,False
+368,"All good now, thank you",GENERAL_CHAT,fintech,False
+369,How do I schedule a recurring transfer?,KNOWLEDGE,fintech,False
+370,Do you ever get tired?,GENERAL_CHAT,saas,False
+371,Recommend a good blender for home use,COMMERCE,ecommerce,False
+372,wetin be your delivery charge and e get any phone wey cost less than 50k?,"KNOWLEDGE,COMMERCE",ecommerce,True
+373,"Good morning, I need help with my subscription","GENERAL_CHAT,KNOWLEDGE",saas,True
+374,wetin be the plan thing again?,CLARIFICATION,saas,False
+375,Do you have a referral program?,KNOWLEDGE,ecommerce,False
+376,What is your compensation policy for late delivery? Because mine is very late and I'm upset,"KNOWLEDGE,ESCALATION",logistics,True
+377,What's your cheapest generator?,COMMERCE,ecommerce,False
+378,show me all the credit alert this month,ACTION,fintech,False
+379,e no dey work,CLARIFICATION,saas,False
+380,Show me my savings balance separately,ACTION,fintech,False
+381,You people don't know what you're doing,ESCALATION,ecommerce,False
+382,Track my package and also give me the return form,CLARIFICATION,ecommerce,False
+383,I need to cancel it,CLARIFICATION,saas,False
+384,is there any hidden charges?,KNOWLEDGE,fintech,False
+385,Show me laptops under 200000 naira,COMMERCE,ecommerce,False
+386,when my subscription go expire?,ACTION,saas,False
+387,How does the returns work and do you have this jacket in blue?,"KNOWLEDGE,COMMERCE",ecommerce,True
+388,"Hi, is anyone there?",GENERAL_CHAT,saas,False
+389,This is a good experience so far,GENERAL_CHAT,saas,False
+390,What is the minimum order amount?,KNOWLEDGE,ecommerce,False
+391,When is my loan due?,ACTION,fintech,False
+392,warranty?,KNOWLEDGE,ecommerce,False
+393,This is unacceptable,ESCALATION,ecommerce,False
+394,How do I migrate data from another platform?,KNOWLEDGE,saas,False
+395,I need assistance,CLARIFICATION,ecommerce,False
+396,What's your forex rate and do you have a dollar savings product?,"KNOWLEDGE,COMMERCE",fintech,True
+397,"Na wa o, good afternoon",GENERAL_CHAT,ecommerce,False
+398,Is there a plan without the storage limit?,COMMERCE,saas,False
+399,I would appreciate speaking with a customer service agent please,ESCALATION,saas,False
+400,"nobody dey pick my call, this na bad service",ESCALATION,saas,False
+401,How do I refer a friend?,KNOWLEDGE,ecommerce,False
+402,I want to buy and also return something,CLARIFICATION,ecommerce,False
+403,Can I set a price alert?,KNOWLEDGE,ecommerce,False
+404,How do I get a refund?,KNOWLEDGE,ecommerce,False
+405,I'm exploring the site,GENERAL_CHAT,saas,False
+406,This is the worst customer service I have ever experienced,ESCALATION,saas,False
+407,Bonjour,GENERAL_CHAT,ecommerce,False
+408,e possible make third party collect package for me?,KNOWLEDGE,logistics,False
+409,the transfer i do this morning don enter?,ACTION,fintech,False
+410,where my parcel dey?,ACTION,logistics,False
+411,Can I talk to your supervisor?,ESCALATION,saas,False
+412,I'm bored,GENERAL_CHAT,ecommerce,False
+413,Are you human?,GENERAL_CHAT,saas,False
+414,How do I link my bank account?,KNOWLEDGE,fintech,False
+415,You're pretty smart for a bot,GENERAL_CHAT,ecommerce,False
+416,"Hey, good evening",GENERAL_CHAT,fintech,False
+417,"That's all I needed, cheers",GENERAL_CHAT,saas,False
+418,"Hello, what laptops do you have?","GENERAL_CHAT,COMMERCE",ecommerce,True
+419,Do you accept installment payments?,KNOWLEDGE,ecommerce,False
+420,I want to buy a new plan and also check my current subscription,"COMMERCE,ACTION",saas,True
+421,What is the interest rate on your loans?,COMMERCE,fintech,False
+422,What is my balance and how do I transfer between accounts?,"ACTION,KNOWLEDGE",fintech,True
+423,"The one I ordered last week, where is it?","CLARIFICATION,ACTION",ecommerce,True
+424,Do you accept Paystack and which plan supports team collaboration?,"KNOWLEDGE,COMMERCE",saas,True
+425,i would like to understand the cancellation policy in detail,KNOWLEDGE,saas,False
+426,What is your cheapest plan for weekly shipments?,COMMERCE,logistics,False
+427,"Very helpful, thank you",GENERAL_CHAT,saas,False
+428,I want the current status of all my active orders,ACTION,ecommerce,False
+429,"I'm unhappy, tell me your complaints process, and I want a human too","ESCALATION,KNOWLEDGE,ESCALATION",saas,True
+430,Check my subscription status and what happens when it expires?,"ACTION,KNOWLEDGE",saas,True
+431,My card was cloned and used for fraudulent transactions,ESCALATION,fintech,False
+432,I need a senior staff to handle this,ESCALATION,fintech,False
+433,Yo!,GENERAL_CHAT,ecommerce,False
+434,How much is in my wallet?,ACTION,fintech,False
+435,I will dispute this charge with my bank,ESCALATION,fintech,False
+436,Do you support two-factor authentication?,KNOWLEDGE,saas,False
+437,"Thanks, I got what I needed",GENERAL_CHAT,saas,False
+438,Just checking if this works,GENERAL_CHAT,saas,False
+439,cancel policy?,KNOWLEDGE,saas,False
+440,Confirm delivery of waybill WB-9920,ACTION,logistics,False
+441,wen will my refund come,KNOWLEDGE,ecommerce,False
+442,Do you have a community forum?,KNOWLEDGE,saas,False
+443,What integrations do you support?,KNOWLEDGE,saas,False
+444,I need this fixed,CLARIFICATION,saas,False
+445,"my account dey restricted, wetin i go do?",KNOWLEDGE,fintech,False
+446,e no gree work,CLARIFICATION,saas,False
+447,Do you ship hazardous materials?,KNOWLEDGE,logistics,False
+448,Do you have a status page?,KNOWLEDGE,saas,False
+449,Confirm my payment and how long does it take to reflect?,"ACTION,KNOWLEDGE",fintech,True
+450,How do I create a shipment online?,KNOWLEDGE,logistics,False
+451,"Yo, anyone online?",GENERAL_CHAT,ecommerce,False
+452,wetin you fit do for me?,GENERAL_CHAT,ecommerce,False
+453,Can I return a sale item?,KNOWLEDGE,ecommerce,False
+454,Can I get a demo before buying?,COMMERCE,saas,False
+455,Can you help?,CLARIFICATION,ecommerce,False
+456,e no enter,CLARIFICATION,fintech,False
+457,How do I save items for later?,KNOWLEDGE,ecommerce,False
+458,I want to make a formal complaint,ESCALATION,fintech,False
+459,Do you sell second-hand laptops?,COMMERCE,ecommerce,False
+460,how long before my account expire after trial,KNOWLEDGE,saas,False
+461,The one I sent earlier,CLARIFICATION,fintech,False
+462,How do I upgrade my account tier?,KNOWLEDGE,fintech,False
+463,What's up?,GENERAL_CHAT,ecommerce,False
+464,"Hi, I want to see your available savings plans","GENERAL_CHAT,COMMERCE",fintech,True
+465,my balance and how una dey calculate interest?,"ACTION,KNOWLEDGE",fintech,True
+466,"Ehen, na so. Thanks",GENERAL_CHAT,ecommerce,False
+467,wetin be the plan wey go give me custom domain?,COMMERCE,saas,False
+468,"I have been waiting for 2 weeks, this is ridiculous",ESCALATION,ecommerce,False
+469,Do you have a returns logistics service?,KNOWLEDGE,logistics,False
+470,How much does it cost and do you deliver to Enugu?,CLARIFICATION,ecommerce,False
+471,"i no see the alert, check if payment enter",ACTION,fintech,False
+472,Track shipment NG8821,ACTION,logistics,False
+473,I like how quickly you respond,GENERAL_CHAT,saas,False
+474,"I run a small business, what do you recommend?",COMMERCE,saas,False
+475,What about the other one?,CLARIFICATION,ecommerce,False
+476,I have a problem,CLARIFICATION,saas,False
+477,"Nice, very smooth",GENERAL_CHAT,ecommerce,False
+478,I appreciate it,GENERAL_CHAT,ecommerce,False
+479,"Check my shipment ABJ-4411, it's been 3 weeks, connect me to manager","ACTION,ESCALATION",logistics,True
+480,How do I calculate shipping cost?,KNOWLEDGE,logistics,False
+481,The plan wahala,CLARIFICATION,saas,False
+482,"I dey find affordable fridge, wetin una get?",COMMERCE,ecommerce,False
+483,I would prefer to continue this conversation with a live agent,ESCALATION,ecommerce,False
+484,Can you tell me a joke?,GENERAL_CHAT,ecommerce,False
+485,"oga i no wan talk to robot, give me human being",ESCALATION,ecommerce,False
+486,"my package never reach me, help me check am",ACTION,ecommerce,False
+487,abeg show me something wey i fit buy for 5k,COMMERCE,ecommerce,False
+488,I require information on your AML/KYC policy,KNOWLEDGE,fintech,False
+489,What is the BVN verification process?,KNOWLEDGE,fintech,False
+490,How do I get a virtual card?,KNOWLEDGE,fintech,False
+491,I've sent 10 emails and no one has responded,ESCALATION,saas,False
+492,"Hey, quick question",GENERAL_CHAT,saas,False
+493,What is the status of my support ticket #9812?,ACTION,saas,False
+494,na how many admin I fit add for one account?,KNOWLEDGE,saas,False
+495,I need a plan that supports 50 users,COMMERCE,saas,False
+496,Compare your standard and express pricing,COMMERCE,logistics,False
+497,Can I use my card abroad?,KNOWLEDGE,fintech,False
+498,What is your NIN verification process?,KNOWLEDGE,fintech,False
+499,"Our payment system is down, we need help immediately",ESCALATION,fintech,False
+500,Someone changed my account email without my consent,ESCALATION,fintech,False
+501,I want a sport bag,COMMERCE,ecommerce,False
+502,The product I bought was,CLARIFICATION,ecommerce,False
+503,"abeg check my order, number is 9012",ACTION,ecommerce,False
+504,See you later,GENERAL_CHAT,ecommerce,False
+505,"Fantastic help, cheers",GENERAL_CHAT,saas,False
+506,What is covered under shipment insurance?,KNOWLEDGE,logistics,False
+507,"Got it, thanks!",GENERAL_CHAT,fintech,False
+508,Your service is terrible,ESCALATION,ecommerce,False
+509,na which phone e get best camera for your shop?,COMMERCE,ecommerce,False
+510,Check my order and what is the warranty on this product?,"ACTION,KNOWLEDGE",ecommerce,True
+511,just handle am for me,CLARIFICATION,fintech,False
+512,What are your payment options and do you have any current deals?,"KNOWLEDGE,COMMERCE",ecommerce,True
+513,What payment options are available?,KNOWLEDGE,ecommerce,False
+514,I need a change,CLARIFICATION,ecommerce,False
+515,Do you have a buyer protection policy?,KNOWLEDGE,ecommerce,False
+516,You caused me to lose money because of your system failure,ESCALATION,fintech,False
+517,Good morning,GENERAL_CHAT,fintech,False
+518,When will my order arrive?,ACTION,ecommerce,False
+519,How do I cancel my subscription?,KNOWLEDGE,saas,False
+520,I need proof that my package was delivered,ACTION,logistics,False
+521,What is your policy on undeliverable packages?,KNOWLEDGE,logistics,False
+522,I am very disappointed,ESCALATION,fintech,False
+523,Can I buy extra seats without upgrading my plan?,COMMERCE,saas,False
+524,Where is it?,CLARIFICATION,ecommerce,False
+525,Hi there!,GENERAL_CHAT,ecommerce,False
+526,Do you sell authentic designer products?,KNOWLEDGE,ecommerce,False
+527,What's your warranty policy and do you sell refurbished laptops?,"KNOWLEDGE,COMMERCE",ecommerce,True
+528,Error,CLARIFICATION,saas,False
+529,My tracking is,CLARIFICATION,logistics,False
+530,what be una return policy and una still get that blue shoe for size 40,"KNOWLEDGE,COMMERCE",ecommerce,True
+531,Is order 0034 still pending?,ACTION,ecommerce,False
+532,una dey do pickup on Saturday?,KNOWLEDGE,logistics,False
+533,I'll check back tomorrow,GENERAL_CHAT,saas,False
+534,Ok I need to think about it,GENERAL_CHAT,ecommerce,False
+535,I want to stop everything,CLARIFICATION,saas,False
+536,Do you have a money-back guarantee and what's your premium plan price?,"KNOWLEDGE,COMMERCE",saas,True
+537,Is there a setup fee?,KNOWLEDGE,saas,False
+538,The package from last week,CLARIFICATION,logistics,False
+539,How can you help me?,GENERAL_CHAT,fintech,False
+540,Check my account and also tell me how to upgrade,CLARIFICATION,saas,False
+541,Send me the details of,CLARIFICATION,saas,False
+542,which laptop better for graphics design work?,COMMERCE,ecommerce,False
+543,Are you conscious?,GENERAL_CHAT,saas,False
+544,I need a delivery update for my purchase from Monday,ACTION,ecommerce,False
+545,And the second option?,CLARIFICATION,saas,False
+546,Thanks so much!,GENERAL_CHAT,ecommerce,False
+547,Track my order ORD-8821,ACTION,ecommerce,False
+548,What payment methods do you accept?,KNOWLEDGE,saas,False
+549,"Good morning, show me phones under 150k, check my order status, and your return window","GENERAL_CHAT,COMMERCE,ACTION,KNOWLEDGE",ecommerce,True
+550,I was skeptical but this is actually useful,GENERAL_CHAT,saas,False
+551,It's not working,CLARIFICATION,saas,False
+552,Can you find my,CLARIFICATION,ecommerce,False
+553,"Show me phones under 100k, check my order status for the one I already bought, and what is your return policy","COMMERCE,ACTION,KNOWLEDGE",ecommerce,True
+554,Is my package on the way?,ACTION,ecommerce,False
+555,Where is my package right now?,ACTION,logistics,False
+556,"hey, what plans do you offer?","GENERAL_CHAT,COMMERCE",saas,True
+557,Can I use my own domain?,KNOWLEDGE,saas,False
+558,"That was helpful, thank you",GENERAL_CHAT,fintech,False
+559,How do I file a claim for a damaged package?,KNOWLEDGE,logistics,False
+560,When will it be done?,CLARIFICATION,saas,False
+561,"It's not working and I'm very angry, connect me to agent","CLARIFICATION,ESCALATION",saas,True
+562,I need to know if my replacement order has been processed,ACTION,ecommerce,False
+563,Are you doing well?,GENERAL_CHAT,saas,False
+564,Same as last time,CLARIFICATION,ecommerce,False
+565,Do you have a bulk shipping plan?,COMMERCE,logistics,False
+566,Can I pay with a Nigerian debit card?,KNOWLEDGE,saas,False
+567,What do you think about Nigeria?,GENERAL_CHAT,ecommerce,False
+568,Do you have a business account?,COMMERCE,fintech,False
+569,Do you work 24/7?,GENERAL_CHAT,saas,False
+570,What is your rate for 1kg from Ibadan to Abuja?,COMMERCE,logistics,False
+571,What plan is best for a growing startup?,COMMERCE,saas,False
+572,una get salary advance product?,COMMERCE,fintech,False
+573,I'll reach out again,GENERAL_CHAT,ecommerce,False
+574,How do I package my item for shipping?,KNOWLEDGE,logistics,False
+575,What is the status of order number EC-22910?,ACTION,ecommerce,False
+576,What areas do you not cover?,KNOWLEDGE,logistics,False
+577,i wan do am,CLARIFICATION,ecommerce,False
+578,What ceiling fans do you have?,COMMERCE,ecommerce,False
+579,Are you available on weekends?,GENERAL_CHAT,saas,False
+580,There's an issue,CLARIFICATION,fintech,False
+581,i wan know if una accept bank transfer,KNOWLEDGE,saas,False
+582,are there extra charges for international transfers,KNOWLEDGE,fintech,False
+583,What's your shipping policy and do you deliver to Port Harcourt?,"KNOWLEDGE,COMMERCE",ecommerce,True
+584,Do you sell children's toys?,COMMERCE,ecommerce,False
+585,Do you accept USSD and which plan allows team collaboration?,"KNOWLEDGE,COMMERCE",saas,True
+586,What are your service level agreements?,KNOWLEDGE,saas,False
+587,Are you GDPR compliant?,KNOWLEDGE,saas,False
+588,How do I add a beneficiary?,KNOWLEDGE,fintech,False
+589,I want something nice for a 5 year old,COMMERCE,ecommerce,False
+590,"I wan do regular shipment, e get any discount?",COMMERCE,logistics,False
+591,What's your data breach policy? I think my account was compromised and I need someone senior,"KNOWLEDGE,ESCALATION",saas,True
+592,What smartwatches do you have?,COMMERCE,ecommerce,False
+593,The delivery matter,CLARIFICATION,logistics,False
+594,I like this chat feature,GENERAL_CHAT,ecommerce,False
+595,What is the minimum deposit?,KNOWLEDGE,fintech,False
+596,I want to see your phones and also track my last order,"COMMERCE,ACTION",ecommerce,True
+597,I need help please,CLARIFICATION,ecommerce,False
+598,"This chatbot is useless, give me a human",ESCALATION,ecommerce,False
+599,I need a good budget smartphone,COMMERCE,ecommerce,False
+600,What happened with that?,CLARIFICATION,fintech,False
+601,e don do me,CLARIFICATION,fintech,False
+602,What is your return policy?,KNOWLEDGE,ecommerce,False
+603,una go hear from my lawyer,ESCALATION,fintech,False
+604,Where is my parcel and what do I do if it's delayed?,"ACTION,KNOWLEDGE",logistics,True
+605,Is my account verified and what docs do I need to upgrade tier?,"ACTION,KNOWLEDGE",fintech,True
+606,What courier do you use?,KNOWLEDGE,ecommerce,False
+607,Cancel the one from yesterday,CLARIFICATION,ecommerce,False
+608,"I need a human to handle this, no disrespect to the AI",ESCALATION,ecommerce,False
+609,Is there a sandbox environment for testing?,KNOWLEDGE,saas,False
+610,What is your earliest pickup time?,KNOWLEDGE,logistics,False
+611,wetin be the update on my delivery?,ACTION,ecommerce,False
+612,What plan do I need and also check if my payment went through?,CLARIFICATION,saas,False
+613,"I sent money 30 minutes ago, has it been received?",ACTION,fintech,False
+614,Your response time is very poor,ESCALATION,saas,False
+615,Transfer this chat to a live agent,ESCALATION,ecommerce,False
+616,What's my account balance? Because I think I was double charged and I need help,"ACTION,ESCALATION",fintech,True
+617,Block it,CLARIFICATION,fintech,False
+618,What happens if my package is lost?,KNOWLEDGE,logistics,False
+619,Can I redirect a package to another address?,KNOWLEDGE,logistics,False
+620,What is your API limit and which plan gives the highest?,"KNOWLEDGE,COMMERCE",saas,True
+621,"I want a dress for a wedding, budget 15000 naira",COMMERCE,ecommerce,False
+622,Do you offer insurance on shipments?,KNOWLEDGE,logistics,False
+623,Is there a way to reach your support team directly?,ESCALATION,saas,False
+624,Something happened to my account,CLARIFICATION,fintech,False
+625,Is there a yearly billing option?,KNOWLEDGE,saas,False
+626,Reverse the last thing,CLARIFICATION,fintech,False
+627,Help me,CLARIFICATION,ecommerce,False
+628,how long warranty e last for electronics?,KNOWLEDGE,ecommerce,False
+629,I was given wrong information by your agent,ESCALATION,saas,False
+630,show me all the generators wey dey available,COMMERCE,ecommerce,False
+631,Please escalate this to your technical team immediately,ESCALATION,saas,False
+632,Greetings,GENERAL_CHAT,fintech,False
+633,Do you ship to Kano and what's the cost for 3kg?,"KNOWLEDGE,COMMERCE",logistics,True
+634,Show me the breakdown of today's transactions,ACTION,fintech,False
+635,I want to check my,CLARIFICATION,fintech,False
+636,"my loan balance, wetin remain?",ACTION,fintech,False
+637,What skincare products do you carry?,COMMERCE,ecommerce,False
+638,how I go know when my plan don expire?,KNOWLEDGE,saas,False
+639,What is your best product for long-term savings?,COMMERCE,fintech,False
+640,How do I become a vendor on your platform?,KNOWLEDGE,ecommerce,False
+641,Do you sell UK used items?,KNOWLEDGE,ecommerce,False
+642,What items can you ship?,KNOWLEDGE,logistics,False
+643,What is the card delivery time?,KNOWLEDGE,fintech,False
+644,trial period?,KNOWLEDGE,saas,False
+645,My shipment wahala,CLARIFICATION,logistics,False
+646,How do I reset my password?,KNOWLEDGE,saas,False
+647,Are your products original?,KNOWLEDGE,ecommerce,False
+648,I want a good webcam for remote work,COMMERCE,ecommerce,False
+649,Explain your fraud policy because I think someone hacked my account and I need help now,"KNOWLEDGE,ESCALATION",fintech,True
+650,Kindly transfer me to a live agent,ESCALATION,ecommerce,False
+651,What phones do you have in stock?,COMMERCE,ecommerce,False
+652,Heyyy,GENERAL_CHAT,ecommerce,False
+653,"Cool, speak later",GENERAL_CHAT,ecommerce,False
+654,Check if my payment was successful,ACTION,saas,False
+655,Are you ChatGPT?,GENERAL_CHAT,ecommerce,False
+656,"Good morning, track order 8812, also what's your exchange policy?","GENERAL_CHAT,ACTION,KNOWLEDGE",ecommerce,True
+657,I am escalating this issue,ESCALATION,saas,False
+658,Hi! Let me ask something,GENERAL_CHAT,saas,False
+659,Can I include a gift message?,KNOWLEDGE,ecommerce,False
+660,How do I increase my transfer limit?,KNOWLEDGE,fintech,False
+661,Subscribe me and also cancel my current plan,CLARIFICATION,saas,False
+662,Just testing this out,GENERAL_CHAT,saas,False
+663,How long does a bank transfer take?,KNOWLEDGE,fintech,False
+664,shipping cost?,KNOWLEDGE,ecommerce,False
+665,Abeg how I go reset my password?,KNOWLEDGE,saas,False
+666,Do you handle customs clearance?,KNOWLEDGE,logistics,False
+667,e get limit for how much I fit save?,KNOWLEDGE,fintech,False
+668,"No worries, I'll figure it out",GENERAL_CHAT,saas,False
+669,Are you licensed by the CBN?,KNOWLEDGE,fintech,False
+670,pls what are ur working hours,KNOWLEDGE,logistics,False
+671,What is your name?,GENERAL_CHAT,saas,False
+672,Check my current plan,ACTION,saas,False
+673,When will delivery attempt happen again?,ACTION,logistics,False
+674,How long does international shipping take?,KNOWLEDGE,logistics,False
+675,I received a phishing message claiming to be from you,ESCALATION,fintech,False
+676,help me choose between plan A and B,COMMERCE,saas,False
+677,Is there a monthly maintenance fee?,KNOWLEDGE,fintech,False
+678,"i wan transfer my account to another person, how?",KNOWLEDGE,saas,False
+679,Where exactly is my parcel right now?,ACTION,logistics,False
+680,am no enter,CLARIFICATION,fintech,False
+681,Is there a way to get a callback?,ESCALATION,saas,False
+682,Is there a Notion or Confluence integration?,KNOWLEDGE,saas,False
+683,What browsers do you support?,KNOWLEDGE,saas,False
+684,check my balance and also how I go save more,CLARIFICATION,fintech,False
+685,Are you powered by AI?,GENERAL_CHAT,saas,False
+686,Can I exchange a product instead of returning?,KNOWLEDGE,ecommerce,False
+687,abeg help me,CLARIFICATION,ecommerce,False
+688,wetin be the status of my last order?,ACTION,ecommerce,False
+689,una get flash sale? when?,KNOWLEDGE,ecommerce,False
+690,What is the difference between standard and express delivery?,KNOWLEDGE,logistics,False
+691,My shipment has been at your facility for 3 weeks with no movement,ESCALATION,logistics,False
+692,wetin be my balance?,ACTION,fintech,False
+693,somebody use my card without my permission,ESCALATION,fintech,False
+694,Did my order leave the warehouse yet?,ACTION,ecommerce,False
+695,What plan is best for a 10-person team?,COMMERCE,saas,False
+696,Do you offer onboarding assistance?,KNOWLEDGE,saas,False
+697,Tell me about yourself,GENERAL_CHAT,saas,False
+698,Can I open a joint account?,KNOWLEDGE,fintech,False
+699,When did my last salary credit come in?,ACTION,fintech,False
+700,My issue has been unresolved for a month,ESCALATION,saas,False
+701,"Is my subscription active because I was charged and it's still not working, get me a manager","ACTION,ESCALATION",saas,True
+702,"this don pass joke, i need real human now",ESCALATION,ecommerce,False
+703,Thanks for your help!,GENERAL_CHAT,ecommerce,False
+704,Do you offer a free trial?,KNOWLEDGE,saas,False
+705,Have a great day!,GENERAL_CHAT,ecommerce,False
+706,What's the cheapest option for a solo developer?,COMMERCE,saas,False
+707,abeg track ABJ-7712 for me,ACTION,logistics,False
+708,"Hey, quick one",GENERAL_CHAT,ecommerce,False
+709,Show me transactions from yesterday,ACTION,fintech,False
+710,What is the maximum file upload size?,KNOWLEDGE,saas,False
+711,"Hello, good day",GENERAL_CHAT,saas,False
+712,How much is my next loan repayment?,ACTION,fintech,False
+713,Recommend a plan for an NGO,COMMERCE,saas,False
+714,Is my account in good standing?,ACTION,saas,False
+715,How do I enable transaction notifications?,KNOWLEDGE,fintech,False
+716,Do you have a mobile app?,KNOWLEDGE,saas,False
+717,how una referral program dey work?,KNOWLEDGE,ecommerce,False
+718,What running shoes do you have for men?,COMMERCE,ecommerce,False
+719,What plan includes API? Check my current quota. I want to upgrade now.,"KNOWLEDGE,ACTION,COMMERCE",saas,True
+720,Move it,CLARIFICATION,logistics,False
+721,"Track shipment NG1234, what's your claims policy, and I need to escalate this","ACTION,KNOWLEDGE,ESCALATION",logistics,True
+722,What plans do you have and when does my current one expire?,"COMMERCE,ACTION",saas,True
+723,una do deliver on sunday?,KNOWLEDGE,ecommerce,False
+724,I want to speak to a human,ESCALATION,ecommerce,False
+725,Bye for now,GENERAL_CHAT,saas,False
+726,The money one,CLARIFICATION,fintech,False
+727,What's your price for next-day delivery?,COMMERCE,logistics,False
+728,I'm referring to what I sent earlier,CLARIFICATION,saas,False
+729,What are your best selling products?,COMMERCE,ecommerce,False
+730,Where is my package and how do I return it if it's wrong?,"ACTION,KNOWLEDGE",ecommerce,True
+731,Switch it,CLARIFICATION,saas,False
+732,What is my loan balance?,ACTION,fintech,False
+733,What time is it where you are?,GENERAL_CHAT,ecommerce,False
+734,check my account,ACTION,fintech,False
+735,Do you offer overnight delivery?,KNOWLEDGE,logistics,False
+736,Where's my order and also I want to return another one,CLARIFICATION,ecommerce,False
+737,Who are you?,GENERAL_CHAT,ecommerce,False
+738,Is cash on delivery available?,KNOWLEDGE,ecommerce,False
+739,how long e go take to reverse wrong transfer?,KNOWLEDGE,fintech,False
+740,What routers do you have?,COMMERCE,ecommerce,False
+741,Show me formal shoes size 43,COMMERCE,ecommerce,False
+742,Which tier gives access to priority support?,COMMERCE,saas,False
+743,What is the shipping cost to Lagos?,KNOWLEDGE,ecommerce,False
+744,"Hi, what is your return policy?","GENERAL_CHAT,KNOWLEDGE",ecommerce,True
+745,How are you?,GENERAL_CHAT,ecommerce,False
+746,I want a written apology and a resolution,ESCALATION,ecommerce,False
+747,The money issue,CLARIFICATION,fintech,False
+748,What's the interest rate on savings and do you have a dollar account?,"KNOWLEDGE,COMMERCE",fintech,True
+749,What yoga mats do you have?,COMMERCE,ecommerce,False
+750,Show my last 5 transactions and what are the transfer charges?,"ACTION,KNOWLEDGE",fintech,True
+751,Can I set a spending limit on my card?,KNOWLEDGE,fintech,False
+752,What do most small businesses go for?,COMMERCE,saas,False
+753,Can you help with everything?,GENERAL_CHAT,saas,False
+754,How much have I saved this month?,ACTION,fintech,False
+755,When does my free trial end?,ACTION,saas,False
+756,What happens to my projects if I downgrade my plan?,KNOWLEDGE,saas,False
+757,how long card delivery go take?,KNOWLEDGE,fintech,False
+758,Is my deposit NDIC insured?,KNOWLEDGE,fintech,False
+759,check if order 3344 don ship,ACTION,ecommerce,False
+760,Do you have Samsung Galaxy A54?,COMMERCE,ecommerce,False
+761,I demand to be contacted by your CEO's office,ESCALATION,saas,False
+762,"I made a payment this morning, confirm it please",ACTION,fintech,False
+763,I was scammed by someone claiming to work for your company,ESCALATION,fintech,False
+764,wetin you fit recommend for a 2 year old child?,COMMERCE,ecommerce,False
+765,"Hi, show me solar inverters, check my last order, and tell me your return policy","GENERAL_CHAT,COMMERCE,ACTION,KNOWLEDGE",ecommerce,True
+766,When was my last payment?,ACTION,saas,False
+767,Can I pay on delivery?,KNOWLEDGE,ecommerce,False
+768,How many active users are on my account?,ACTION,saas,False
+769,That thing I asked before,CLARIFICATION,saas,False
+770,Ndewo,GENERAL_CHAT,ecommerce,False
+771,When will my refund hit my account?,KNOWLEDGE,ecommerce,False
+772,Oga good morning,GENERAL_CHAT,ecommerce,False
+773,How do I know if an item is in stock?,KNOWLEDGE,ecommerce,False
+774,"I want to buy a refrigerator, what are the options?",COMMERCE,ecommerce,False
+775,My order shows processing but it has been 5 days,ACTION,ecommerce,False
+776,Do you have a loyalty program?,KNOWLEDGE,ecommerce,False
+777,Do you have a student discount?,KNOWLEDGE,saas,False
+778,show me wetin i spend today,ACTION,fintech,False
+779,My transfer failed and I want to speak to someone immediately,"ACTION,ESCALATION",fintech,True
+780,My shipment was supposed to arrive today,ACTION,logistics,False
+781,Is there a withdrawal fee?,KNOWLEDGE,fintech,False
+782,How long before an uncollected package is returned?,KNOWLEDGE,logistics,False
+783,Is there a limit on storage?,KNOWLEDGE,saas,False
+784,What are your plans and can you check my account?,CLARIFICATION,saas,False
+785,Any update?,CLARIFICATION,logistics,False
+786,Has my parcel been picked up?,ACTION,logistics,False
+787,just check my balance quickly,ACTION,fintech,False
+788,kindly let me know your refund timeline,KNOWLEDGE,ecommerce,False
+789,Track my order number 8812 because it's been 2 weeks and I'm very angry,"ACTION,ESCALATION",ecommerce,True
+790,Can I pay with transfer?,KNOWLEDGE,ecommerce,False
+791,Do you have a student plan and what does it include?,"KNOWLEDGE,COMMERCE",saas,True
+792,I'm having trouble,CLARIFICATION,saas,False
+793,I need a gas cooker,COMMERCE,ecommerce,False
+794,What plan includes custom branding?,COMMERCE,saas,False
+795,"Hello, track shipment NG-7712 for me please","GENERAL_CHAT,ACTION",logistics,True
+796,Please help me with this,CLARIFICATION,logistics,False
+797,What time will my order arrive today?,ACTION,ecommerce,False
+798,"I ordered on Monday, still no update",ACTION,ecommerce,False
+799,Which account type earns the most interest?,COMMERCE,fintech,False
+800,How do I return an item and can I also find the same item in another color?,"KNOWLEDGE,COMMERCE",ecommerce,True
+801,Can you explain your fraud protection policy? I think I've been defrauded through your platform,"KNOWLEDGE,ESCALATION",fintech,True
+802,I need email contact for your complaints department,ESCALATION,fintech,False
+803,Hi again,GENERAL_CHAT,saas,False
+804,Not sure what I want yet,GENERAL_CHAT,ecommerce,False
+805,How do I become a logistics partner?,KNOWLEDGE,logistics,False
+806,What is your policy on counterfeit items?,KNOWLEDGE,ecommerce,False
+807,What I asked about yesterday,CLARIFICATION,saas,False
+808,I need a plan for 3 users,COMMERCE,saas,False
+809,What is your foreign exchange rate?,KNOWLEDGE,fintech,False
+810,Do you support OAuth login?,KNOWLEDGE,saas,False
+811,"I want to get a birthday cake, do you have bakeries?",COMMERCE,ecommerce,False
+812,what currencies do you support,KNOWLEDGE,fintech,False
+813,do you guys have a money back guarantee,KNOWLEDGE,saas,False
+814,Has my invoice been generated for this month?,ACTION,saas,False
+815,When is your next sale?,KNOWLEDGE,ecommerce,False
+816,What is the renewal date for my subscription?,ACTION,saas,False
+817,Can I cancel an order after placing it?,KNOWLEDGE,ecommerce,False
+818,What is your response time for support tickets?,KNOWLEDGE,saas,False
+819,Has the reversal been processed?,ACTION,fintech,False
+820,What is the maximum wallet balance?,KNOWLEDGE,fintech,False
+821,How does your auto-save work and what product gives the best return?,"KNOWLEDGE,COMMERCE",fintech,True
+822,Hello! Hope you're well,GENERAL_CHAT,ecommerce,False
+823,Is my trial still active?,ACTION,saas,False
+824,What items are not returnable?,KNOWLEDGE,ecommerce,False
+825,How many seats do I have left?,ACTION,saas,False
+826,I don't understand,CLARIFICATION,saas,False
+827,I need to know the transfer fee and also your dollar account interest rate,"KNOWLEDGE,COMMERCE",fintech,True
+828,Hi,GENERAL_CHAT,saas,False
+829,abeg sort am out,CLARIFICATION,fintech,False
+830,What is your uptime guarantee?,KNOWLEDGE,saas,False
+831,Do you have video tutorials?,KNOWLEDGE,saas,False
+832,Undo what happened,CLARIFICATION,fintech,False
+833,How do I calculate dimensional weight?,KNOWLEDGE,logistics,False
+834,What is your refund policy?,KNOWLEDGE,saas,False
+835,How does the auction feature work?,KNOWLEDGE,ecommerce,False
+836,I'm done with this company,ESCALATION,ecommerce,False
+837,una accept bank transfer for payment?,KNOWLEDGE,ecommerce,False
+838,Do you have any promo going on?,COMMERCE,saas,False
+839,Check it for me,CLARIFICATION,ecommerce,False
+840,Good day,GENERAL_CHAT,logistics,False
+841,Was it successful?,CLARIFICATION,fintech,False
+842,Check the status of my last order,ACTION,ecommerce,False
+843,"God bless you, thank you",GENERAL_CHAT,ecommerce,False
+844,Something went wrong with mine,CLARIFICATION,fintech,False
+845,I need a men's perfume as a gift,COMMERCE,ecommerce,False
+846,Could you please connect me to a human representative?,ESCALATION,ecommerce,False
+847,working hours?,KNOWLEDGE,logistics,False
+848,Do you offer door-to-door delivery?,KNOWLEDGE,logistics,False
+849,una SDK dey support Python?,KNOWLEDGE,saas,False
+850,What is your rate for shipping to Abuja from Lagos?,COMMERCE,logistics,False
+851,How many API requests did I make today?,ACTION,saas,False
+852,Can I connect to Slack?,KNOWLEDGE,saas,False
+853,My order thing,CLARIFICATION,ecommerce,False
+854,"my order number na 55221, abeg check am",ACTION,ecommerce,False
+855,"i dey wait for my delivery since yesterday, any update?",ACTION,ecommerce,False
+856,How long does the free trial last?,KNOWLEDGE,saas,False
+857,you sabi pidgin?,GENERAL_CHAT,ecommerce,False
+858,Which plan includes analytics?,COMMERCE,saas,False
+859,How long does delivery take and do you have Samsung A54 in stock?,"KNOWLEDGE,COMMERCE",ecommerce,True
+860,What is your return window and do you have iPhones in stock?,"KNOWLEDGE,COMMERCE",ecommerce,True
+861,What are your business hours?,KNOWLEDGE,logistics,False
+862,"Check if order 6623 shipped, if not I want a refund and to speak to someone","ACTION,ESCALATION",ecommerce,True
+863,Show me gaming laptops under 400000 naira,COMMERCE,ecommerce,False
+864,e get any failed charge on my account?,ACTION,saas,False
+865,Which AI model are you?,GENERAL_CHAT,saas,False
+866,"My tracking link is not working, check manually",ACTION,logistics,False
+867,Is there a free tier and what does the pro plan include?,"KNOWLEDGE,COMMERCE",saas,True
+868,"i need something wey fit 20 person team, which plan?",COMMERCE,saas,False
+869,What is your policy if delivery fails?,KNOWLEDGE,logistics,False
+870,"package no come, please check order 8899",ACTION,ecommerce,False
+871,Just browsing around,GENERAL_CHAT,ecommerce,False
+872,Does the pro plan include API access?,KNOWLEDGE,saas,False
+873,How long does withdrawal take?,KNOWLEDGE,fintech,False
+874,I need to talk to someone right now,ESCALATION,saas,False
+875,How do I report a bad seller?,KNOWLEDGE,ecommerce,False
+876,"Hello, how much is shipping to Kano?","GENERAL_CHAT,KNOWLEDGE",ecommerce,True
+877,Did it go through?,CLARIFICATION,fintech,False
+878,Thanks a lot,GENERAL_CHAT,saas,False
+879,"Okay, thanks bye",GENERAL_CHAT,ecommerce,False
+880,"There's an issue, please get me a human","CLARIFICATION,ESCALATION",ecommerce,True
+881,What documents are needed for international shipment?,KNOWLEDGE,logistics,False
+882,I want to upgrade my plan and also check my current usage,"COMMERCE,ACTION",saas,True
+883,Show me all available plans and their prices,COMMERCE,saas,False
+884,"nobody dey help me since morning, this na poor service",ESCALATION,saas,False
+885,Show me phones under 100k and also update me on my pending order,"COMMERCE,ACTION",ecommerce,True
+886,card fee?,KNOWLEDGE,fintech,False
+887,Any ankara fabric on sale?,COMMERCE,ecommerce,False
+888,Can I schedule a pickup?,KNOWLEDGE,logistics,False
+889,Is it ready?,CLARIFICATION,ecommerce,False
+890,Do you offer free shipping?,KNOWLEDGE,ecommerce,False
+891,"my parcel suppose reach since yesterday, check am",ACTION,logistics,False
+892,Is my money insured?,KNOWLEDGE,fintech,False
+893,How do I report a bug?,KNOWLEDGE,saas,False
+894,wetin go happen if I no renew my subscription?,KNOWLEDGE,saas,False
+895,Show me men's shirts in XL,COMMERCE,ecommerce,False
+896,"Sorted, thank you",GENERAL_CHAT,saas,False
+897,Track my order 9010 because I'm tired of waiting and I want a human,"ACTION,ESCALATION",ecommerce,True
+898,What can I ask you?,GENERAL_CHAT,saas,False
+899,Do you provide packaging materials?,KNOWLEDGE,logistics,False
+900,What are your plans and which one is best for a small team?,"KNOWLEDGE,COMMERCE",saas,True
+901,Can I insure my shipment?,KNOWLEDGE,logistics,False
+902,Has my package been picked up from the sender?,ACTION,logistics,False
+903,"I don't want to chat, I want to call someone",ESCALATION,saas,False
+904,What are the requirements to sell on your platform?,KNOWLEDGE,ecommerce,False
+905,How do I unblock my card?,KNOWLEDGE,fintech,False
+906,My package was supposed to arrive yesterday,ACTION,logistics,False
+907,kindly confirm my payment status,ACTION,fintech,False
+908,"I need a gift for my mum, budget 10000",COMMERCE,ecommerce,False
+909,My money was deducted and the order never came,ESCALATION,ecommerce,False
+910,"I want to buy a TV, what do you recommend?",COMMERCE,ecommerce,False
+911,What is your escalation process? I want to go through it immediately,"KNOWLEDGE,ESCALATION",saas,True
+912,What keyboards do you have?,COMMERCE,ecommerce,False
+913,My account issue from before,CLARIFICATION,fintech,False
+914,Thank you jare,GENERAL_CHAT,ecommerce,False
+915,Do you have a Zapier integration?,KNOWLEDGE,saas,False
+916,What stationery do you have in bulk?,COMMERCE,ecommerce,False
+917,Did my payment go through?,ACTION,fintech,False
+918,i get problem,CLARIFICATION,fintech,False
+919,Update me on order placed last Thursday,ACTION,ecommerce,False
+920,I need to order something and also complain about an old order,CLARIFICATION,ecommerce,False
+921,What happens if my BVN is not verified?,KNOWLEDGE,fintech,False
+922,Check if my salary has come in,ACTION,fintech,False
+923,What is your warranty policy?,KNOWLEDGE,ecommerce,False
+924,"This is fraud, I am reporting you",ESCALATION,fintech,False
+925,Are you a robot?,GENERAL_CHAT,ecommerce,False
+926,e don do me somehow,CLARIFICATION,fintech,False
+927,"abeg this na emergency, my account balance disappear",ESCALATION,fintech,False
+928,How do I delete my account?,KNOWLEDGE,saas,False
+929,Nothing is working,CLARIFICATION,saas,False
+930,Where exactly is my delivery right now?,ACTION,logistics,False
+931,Do gift cards expire?,KNOWLEDGE,ecommerce,False
+932,Your promises are not being kept,ESCALATION,ecommerce,False
+933,check if my team member don join,ACTION,saas,False
+934,Please remove it,CLARIFICATION,ecommerce,False
+935,I want my money back,CLARIFICATION,ecommerce,False
+936,What are your loan products?,COMMERCE,fintech,False
+937,abeg check if my transfer don go through,ACTION,fintech,False
+938,How do I change my transaction PIN?,KNOWLEDGE,fintech,False
+939,Do you have a business loan?,COMMERCE,fintech,False
+940,What laptops do you have for students?,COMMERCE,ecommerce,False
+941,I am going to report to CBN,ESCALATION,fintech,False
+942,"Bros, how e dey?",GENERAL_CHAT,ecommerce,False
+943,I want to cancel and also check my balance,"CLARIFICATION,ACTION",fintech,True
+944,Which plan allows custom domains?,COMMERCE,saas,False
+945,pls check my order status,ACTION,ecommerce,False
+946,Is there a hold on my account?,ACTION,fintech,False
+947,How early do Black Friday deals start?,KNOWLEDGE,ecommerce,False
+948,Which of your products is best for short term savings?,COMMERCE,fintech,False
+949,you be AI or human?,GENERAL_CHAT,ecommerce,False
+950,una deliver to all states?,KNOWLEDGE,logistics,False
+951,How do I redeem my loyalty points?,KNOWLEDGE,ecommerce,False
+952,Show me air conditioners,COMMERCE,ecommerce,False
+953,What interest rate do you pay on locked savings?,COMMERCE,fintech,False
+954,How much is pickup plus delivery within Lagos?,COMMERCE,logistics,False
+955,I want to sue you people,ESCALATION,fintech,False
+956,na which TV brand e get the best warranty?,COMMERCE,ecommerce,False
+957,Was my transfer successful?,ACTION,fintech,False
+958,My account thing,CLARIFICATION,fintech,False
+959,"Hello, I'm new here",GENERAL_CHAT,ecommerce,False
+960,What is the enterprise plan price?,COMMERCE,saas,False
+961,Good afternoon,GENERAL_CHAT,logistics,False
+962,e show error,CLARIFICATION,fintech,False
+963,Show me baby diapers,COMMERCE,ecommerce,False
+964,Where is my shipment and I need to speak to someone urgently,"ACTION,ESCALATION",logistics,True
+965,Is my payment done? If not escalate this because it's affecting my business,"ACTION,ESCALATION",saas,True
+966,Track order ORD-5512 and what is the replacement policy?,"ACTION,KNOWLEDGE",ecommerce,True
+967,Do you ship fragile items?,KNOWLEDGE,logistics,False
+968,What's the update?,CLARIFICATION,logistics,False
+969,Is my subscription still active?,ACTION,saas,False
+970,Stop the current one,CLARIFICATION,saas,False
+971,What documents do I need to register?,KNOWLEDGE,fintech,False
+972,Someone made unauthorized transactions on my account,ESCALATION,fintech,False
+973,I want a full refund immediately,ESCALATION,ecommerce,False
+974,Has my package cleared customs?,ACTION,logistics,False
+975,abeg show me phone wey get long battery life,COMMERCE,ecommerce,False
+976,How many days do I have to return an item?,KNOWLEDGE,ecommerce,False
+977,How do I write a product review?,KNOWLEDGE,ecommerce,False
+978,wetin be the rate to send package from PH to Lagos?,COMMERCE,logistics,False
+979,"I placed an order 3 days ago, where is it?",ACTION,ecommerce,False
+980,"i wan close my account, wetin go happen to my money?",KNOWLEDGE,fintech,False
+981,Hello,GENERAL_CHAT,ecommerce,False
+982,Is it still available?,CLARIFICATION,ecommerce,False
+983,That error I mentioned,CLARIFICATION,saas,False
+984,refund?,KNOWLEDGE,ecommerce,False
+985,I need a good quality power bank,COMMERCE,ecommerce,False
+986,My thing isn't working,CLARIFICATION,saas,False
+987,There is an issue with my salary payment and it's urgent,ESCALATION,fintech,False
+988,How do I withdraw to my bank account?,KNOWLEDGE,fintech,False
+989,How do I open an account?,KNOWLEDGE,fintech,False
+990,Hello o,GENERAL_CHAT,ecommerce,False
+991,Will come back if I need more,GENERAL_CHAT,saas,False
+992,what's included in enterprise plan,KNOWLEDGE,saas,False
+993,Do you have a bulk purchase option?,KNOWLEDGE,ecommerce,False
+994,"What plan is best for 5 users, check if my current plan supports more seats, and what's the upgrade cost","COMMERCE,KNOWLEDGE,ACTION",saas,True
+995,Why was I charged twice?,ACTION,fintech,False
+996,"oga, una get support on weekends?",KNOWLEDGE,saas,False
+997,"na urgent matter, package wey contain medicine don missing",ESCALATION,logistics,False
+998,I have been charged twice and nobody is helping me,ESCALATION,fintech,False
+999,How do I arrange a pickup from my location?,KNOWLEDGE,logistics,False
+1000,I ordered number,CLARIFICATION,ecommerce,False
+1001,Update me,CLARIFICATION,logistics,False
+1002,abeg sort am,CLARIFICATION,fintech,False
+1003,wetin be the daily transfer limit?,KNOWLEDGE,fintech,False
+1004,Thank you,GENERAL_CHAT,ecommerce,False
+1005,What is the interest rate on savings?,KNOWLEDGE,fintech,False
+1006,What is the maximum weight per package?,KNOWLEDGE,logistics,False
+1007,My previous complaint,CLARIFICATION,fintech,False
+1008,Is there any failed payment on my account?,ACTION,saas,False
+1009,"Nothing, just testing",GENERAL_CHAT,saas,False
+1010,Check my last debit on this account,ACTION,fintech,False
+1011,Compare the starter and business plans for me,COMMERCE,saas,False
+1012,"Good morning, please check my order status","GENERAL_CHAT,ACTION",ecommerce,True
+1013,Check my balance and also explain your transfer fees,CLARIFICATION,fintech,False
+1014,Let me think about it,GENERAL_CHAT,ecommerce,False
+1015,How much to ship a TV from Lagos to Enugu?,COMMERCE,logistics,False
+1016,What plan do I need for API access?,COMMERCE,saas,False
+1017,"somebody enter my account, help me freeze am now",ESCALATION,fintech,False
+1018,Has my colleague accepted the team invite?,ACTION,saas,False
+1019,What's the difference between the basic and pro plan?,KNOWLEDGE,saas,False
+1020,Still the same problem,CLARIFICATION,saas,False
+1021,I am respectfully requesting to speak with senior management,ESCALATION,saas,False
+1022,i don report una go CBN already,ESCALATION,fintech,False
+1023,Can a third party collect on my behalf?,KNOWLEDGE,logistics,False
+1024,Hiya,GENERAL_CHAT,saas,False
+1025,Show me your savings plans and also check my wallet balance,"COMMERCE,ACTION",fintech,True
+1026,wetin I go do?,CLARIFICATION,ecommerce,False
+1027,What can you do?,GENERAL_CHAT,ecommerce,False
+1028,Do you ship internationally?,KNOWLEDGE,ecommerce,False
+1029,I want to buy one but I'm not sure which,"CLARIFICATION,COMMERCE",ecommerce,True
+1030,What are your savings products and what rate do you offer?,"KNOWLEDGE,COMMERCE",fintech,True
+1031,"which one better, standard or premium?",COMMERCE,saas,False
+1032,Do you restock sold-out items?,KNOWLEDGE,ecommerce,False
+1033,Can I change my delivery address after ordering?,KNOWLEDGE,ecommerce,False
+1034,Delete that,CLARIFICATION,saas,False
+1035,"I want to invest 500000 naira, what do you recommend?",COMMERCE,fintech,False
+1036,please confirm if my order don ship,ACTION,ecommerce,False
+1037,i wan lodge formal complaint,ESCALATION,fintech,False
+1038,Is my subscription active and what happens when it expires?,"ACTION,KNOWLEDGE",saas,True
+1039,What is your API rate limit?,KNOWLEDGE,saas,False
+1040,How do I fund my wallet?,KNOWLEDGE,fintech,False
+1041,Do you deliver to Kano?,KNOWLEDGE,ecommerce,False
+1042,Check the status of my shipment,ACTION,logistics,False
