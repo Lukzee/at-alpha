@@ -75,24 +75,32 @@ The dataset (`atina_icl1_dataset_v2.jsonl`) contains examples stored as JSON obj
 
 The model was successfully fine-tuned on the v2 balanced dataset (11.8k examples) with the following production-ready metrics:
 
-### Accuracy Metrics
+### Accuracy Metrics (ICL-1)
 - **F1 Score (Macro):** 0.973 (Exceeds >0.90 target)
 - **F1 Score (Micro):** 0.973
 - **Precision (Micro):** 0.994 (Demonstrates extremely high confidence, minimizing false positive routing)
 - **Recall (Micro):** 0.953
 
 ### Latency / Speed Metrics
-**1. Raw Inference Speed (PyTorch / CPU-Only):**
+
+For an accurate representation of system performance versus user experience, we track both **Core Execution Latency** (the internal time taken to execute the logic/model) and **Total API Round-Trip Latency** (the Postman/client response time, which includes network transit, HTTP protocol overhead, and DNS lookup).
+
+**1. Legacy Keyword Approach (Regex-Based):**
+- **Core Execution Latency:** ~10ms
+- **Total API Round-Trip Latency:** ~37ms
+- *Note:* While exceptionally fast due to zero ML overhead, this approach is brittle against synonyms, complex multi-intent sentences, and edge cases.
+
+**2. ICL-1 Raw Inference Speed (PyTorch / CPU-Only):**
 During evaluation on the Dell Latitude i7-8650U (without ONNX optimization), the model recorded:
 - **Throughput:** ~43.78 samples per second.
 - **Raw Inference Latency:** ~22.8ms per request.
 
-**2. Real-World API Speed (ONNX / Flask):**
-Tested via Postman hitting the local Flask API endpoint (which includes JSON parsing, Python Tokenization, ONNX inference, and Flask HTTP response overhead):
-- **Total Round-Trip Latency:** ~102ms per request.
+**3. ICL-1 Real-World API Speed (ONNX / Flask):**
+Tested via Postman hitting the local Flask API endpoint:
+- **Total API Round-Trip Latency:** ~102ms per request.
 
 **Conclusion on Speed:** 
-A 102ms full HTTP round-trip is extremely fast for an LLM-based router. Since the core model inference takes only ~22ms, the remaining ~80ms is primarily the overhead of Python's tokenizer and Flask's web server. In production, this guarantees the routing orchestration step will feel virtually instantaneous to the end user.
+A 102ms full HTTP round-trip is extremely fast for an LLM-based router. While the legacy keyword approach is technically faster (37ms round-trip), ICL-1 offers vastly superior semantic understanding and accuracy. Because the core model inference takes only ~22.8ms, the remaining overhead (Python's tokenizer, Flask's web server, and network transit) is acceptable. In production, this guarantees the routing orchestration step will still feel virtually instantaneous to the end user.
 
 ## 8. Deployment Plan
 
