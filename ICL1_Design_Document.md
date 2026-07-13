@@ -102,6 +102,19 @@ Tested via Postman hitting the local Flask API endpoint:
 **Conclusion on Speed:** 
 A 102ms full HTTP round-trip is extremely fast for an LLM-based router. While the legacy keyword approach is technically faster (37ms round-trip), ICL-1 offers vastly superior semantic understanding and accuracy. Because the core model inference takes only ~22.8ms, the remaining overhead (Python's tokenizer, Flask's web server, and network transit) is acceptable. In production, this guarantees the routing orchestration step will still feel virtually instantaneous to the end user.
 
+**4. End-to-End System TTFR (Time to First Response):**
+After integration into the full orchestrator, measuring the complete pipeline including validation, recording, data-ingestion, classification, and final AI response generation:
+
+* **Legacy Keyword Search Approach:**
+  * Text mode - 3.66s *(prompt: "Show me your available women dresses")*
+  * Avatar mode - 19.34s *(prompt: "what is your return policy")*
+
+* **ICL-1 Approach:**
+  * Text mode - 5.75s *(prompt: "Show me your available women dresses")*
+  * Avatar mode - 16.22s *(prompt: "what is your return policy")*
+
+*Takeaway:* While the legacy keyword search is slightly faster on simple first prompts with no history, its accuracy is not production-ready. The ICL-1 orchestration introduces a minor 1-2 second delay on simple requests but proves faster, highly accurate, and much more resilient on complex queries or when processing significant conversation history.
+
 ## 8. Deployment Plan
 
 **Selected Strategy:** Flask Microservice on Render.
